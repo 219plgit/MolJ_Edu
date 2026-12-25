@@ -1,0 +1,17 @@
+{
+ "title": "eIF3 with one interface misplaced: a hypothesis to reject",
+ "nucleus": "Prt1",
+ "ask": [
+  "Tif34+Tif35",
+  "Prt1+Tif34"
+ ],
+ "remove": [
+  "Tif32"
+ ],
+ "background": "The AlphaFold model of the eIF3 core with one interface moved on purpose: Tif35 is attached to Nip1 where the predictions and the experiment attach it to Tif34.",
+ "source": "table eif3_candidate_misplaced.csv of PCJ",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave"
+ ]
+}

@@ -1,0 +1,5 @@
+protein_a,protein_b,score,source
+A,B,3,teaching model
+B,C,1,teaching model
+C,D,2,teaching model
+D,A,1,teaching model

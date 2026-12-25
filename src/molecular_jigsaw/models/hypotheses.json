@@ -1,0 +1,74 @@
+{
+ "grb2_recruitment": {
+  "title": "How does Grb2 depend on the phosphate?",
+  "background": "Two ways of writing the same sentence, \"Grb2 binds the receptor only when the tyrosine is phosphorylated\", as a model.",
+  "hypotheses": [
+   [
+    "a rule on Grb2: Grb2 is added only after the phosphate",
+    "phosphotyrosine_rule"
+   ],
+   [
+    "the phosphate as a bridge piece between receptor and Grb2",
+    "phosphotyrosine"
+   ]
+  ],
+  "observed": [
+   "Grb2+Sos",
+   "EGFR+pTyr"
+  ],
+  "evidence": [
+   "Grb2 and Sos are bound to each other in cells before the receptor is activated",
+   "the activated receptor carries the phosphate"
+  ]
+ },
+ "proteasome_order": {
+  "title": "Is the order of the beta subunits fixed?",
+  "background": "The textbook order of the late steps is beta5, then beta6, then beta1. The reported contacts show each subunit on the 13S precursor.",
+  "hypotheses": [
+   [
+    "the textbook order, as binding dependencies",
+    "proteasome_textbook"
+   ],
+   [
+    "no order: each subunit binds the 13S precursor directly",
+    "proteasome"
+   ]
+  ],
+  "observed": [
+   "13S+beta1",
+   "13S+beta1+beta5"
+  ],
+  "evidence": [
+   "precursor resolved by cryo-EM",
+   "precursor resolved by cryo-EM"
+  ]
+ },
+ "eif3_interfaces": {
+  "title": "Which interfaces hold the eIF3 core together?",
+  "background": "Three candidate sets of interfaces for the same five subunits.",
+  "hypotheses": [
+   [
+    "the four interfaces from mass spectrometry",
+    "eif3"
+   ],
+   [
+    "the seven interfaces of the AlphaFold predictions",
+    "eif3_alphafold"
+   ],
+   [
+    "the predicted interfaces with one misplaced",
+    "eif3_misplaced"
+   ]
+  ],
+  "observed": [
+   "Tif34+Tif35",
+   "Prt1+Tif34",
+   "Prt1+Tif34+Tif35"
+  ],
+  "evidence": [
+   "subcomplex seen by native mass spectrometry",
+   "subcomplex seen by native mass spectrometry",
+   "subcomplex seen by native mass spectrometry"
+  ]
+ }
+}

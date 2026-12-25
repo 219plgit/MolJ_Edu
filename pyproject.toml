@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "molecular-jigsaw"
+version = "1.0"
+description = "Molecular Jigsaw for teaching protein and RNA–protein assembly with computed answer keys"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Maria Teresa Liò"}, {name = "Pietro Liò"}]
+dependencies = ["matplotlib>=3.5"]
+
+[project.optional-dependencies]
+structure = ["biopython>=1.79"]
+test = ["pytest"]
+
+[project.scripts]
+moljigsaw = "molecular_jigsaw.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+molecular_jigsaw = ["models/*.json", "models/*/*.csv", "models/*/*.json"]

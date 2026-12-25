@@ -1,0 +1,7 @@
+protein_a,protein_b,source
+mRNA,hairpin,"the aptamer hairpin, seen in the ligand-bound structure (PDB 3Q50)"
+hairpin,preQ1,"preQ1 binds in the loop of the folded hairpin (PDB 3Q50)"
+mRNA,pseudoknot,"the tail of the aptamer pairs with the loop: an H-type pseudoknot (PDB 3Q50)"
+hairpin,pseudoknot,"the pseudoknot is a second fold over the hairpin"
+preQ1,pseudoknot,"the ligand is enclosed by the pseudoknot and holds it"
+mRNA,30S subunit,"the 30S subunit binds the Shine-Dalgarno sequence"

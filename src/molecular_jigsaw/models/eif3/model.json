@@ -1,0 +1,18 @@
+{
+ "title": "eIF3: the assembly mode decides",
+ "nucleus": "Prt1",
+ "ask": [
+  "Tif34+Tif35",
+  "Prt1+Tif34"
+ ],
+ "remove": [
+  "Tif32"
+ ],
+ "background": "The core of yeast eIF3, a translation initiation factor, has five subunits. The pair Tif34-Tif35 is observed by mass spectrometry.",
+ "source": "Politis et al. 2015, as encoded in the PCJ paper",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave",
+  "the connector shapes are keys for the declared interfaces, not molecular surfaces"
+ ]
+}

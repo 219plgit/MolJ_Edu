@@ -1,0 +1,6 @@
+name,kind,note,pdb
+IkBa,protein,inhibitor of NF-kB,1NFI
+phosphate,modification,one piece for two serines,
+E3,protein,ubiquitin ligase SCF-bTrCP,
+ubiquitin,modification,one piece for the chain; PDB reference shows one ubiquitin,1UBQ
+proteasome,complex,the whole proteasome as one piece,5GJR

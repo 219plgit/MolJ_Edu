@@ -1,0 +1,21 @@
+{
+ "title": "A preQ1 riboswitch: a fold that hides a binding site",
+ "nucleus": "mRNA",
+ "ask": [
+  "mRNA+pseudoknot",
+  "mRNA+hairpin+preQ1+pseudoknot",
+  "mRNA+hairpin+preQ1+30S subunit"
+ ],
+ "remove": [
+  "preQ1"
+ ],
+ "background": "A translational preQ1 riboswitch. The leader of the mRNA folds into a hairpin; the ligand preQ1 binds it; with the ligand bound, the tail pairs with the loop and closes a pseudoknot that covers the Shine-Dalgarno sequence, so the 30S subunit cannot bind and the message is not translated.",
+ "source": "teaching model of a class I preQ1 riboswitch; PDB 3Q50",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave: the pseudoknot does not open again",
+  "the connector shapes are keys for the declared interfaces, not molecular surfaces",
+  "the RNA is one piece and a fold is another: a fold enters the model from evidence, as an interface does, and is not predicted from the sequence",
+  "the pseudoknot is said to need the ligand; in solution it forms without it, less often"
+ ]
+}

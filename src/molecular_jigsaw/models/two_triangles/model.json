@@ -1,0 +1,12 @@
+{
+ "title": "Two triangles: the same description, a different complex",
+ "nucleus": "A",
+ "ask": ["A+B+C"],
+ "background": "Six pieces in two separate rings of three. Weisfeiler-Lehman refinement gives every piece the same colour here and in 'ring6', yet one builds a complex of six and the other cannot.",
+ "source": "teaching model",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave",
+  "the connector shapes are keys for the declared interfaces, not molecular surfaces"
+ ]
+}

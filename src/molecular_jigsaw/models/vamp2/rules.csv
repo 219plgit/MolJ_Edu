@@ -1,0 +1,7 @@
+rule,first,second,reason
+dependency,SNAP25,Syntaxin-1A,syntaxin-1A is seated after SNAP25
+dependency,Syntaxin-1A,Munc18-1,
+dependency,VAMP2,Complexin,complexin needs both of its supports
+dependency,Syntaxin-1A,Complexin,complexin needs both of its supports
+dependency,SNAP25,Syt-1,synaptotagmin-1 needs both of its supports
+dependency,Syntaxin-1A,Syt-1,synaptotagmin-1 needs both of its supports

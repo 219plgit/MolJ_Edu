@@ -1,0 +1,1299 @@
+{
+ "4ebp1_switch": {
+  "loops": 0,
+  "complete_complex_forms": false,
+  "binding_orders": null,
+  "assembly_trees": 0,
+  "allowed_subcomplexes": 7,
+  "asked": [
+   [
+    [
+     "eIF4E",
+     "eIF4G"
+    ],
+    null,
+    0,
+    true
+   ],
+   [
+    [
+     "eIF4E",
+     "4E-BP1"
+    ],
+    null,
+    0,
+    true
+   ],
+   [
+    [
+     "4E-BP1",
+     "phosphate"
+    ],
+    null,
+    0,
+    true
+   ],
+   [
+    [
+     "eIF4E",
+     "4E-BP1",
+     "phosphate"
+    ],
+    null,
+    0,
+    false
+   ]
+  ],
+  "removed": [
+   [
+    [
+     "phosphate"
+    ],
+    [
+     [
+      "eIF4E",
+      "eIF4G"
+     ],
+     [
+      "eIF4E",
+      "4E-BP1"
+     ]
+    ]
+   ],
+   [
+    [
+     "4E-BP1"
+    ],
+    [
+     [
+      "phosphate"
+     ],
+     [
+      "eIF4E",
+      "eIF4G"
+     ]
+    ]
+   ]
+  ],
+  "trees_up_to_symmetry": null
+ },
+ "chain4": {
+  "loops": 0,
+  "complete_complex_forms": true,
+  "binding_orders": null,
+  "assembly_trees": 5,
+  "allowed_subcomplexes": 10,
+  "asked": [
+   [
+    [
+     "A",
+     "B"
+    ],
+    null,
+    2,
+    true
+   ],
+   [
+    [
+     "B",
+     "C"
+    ],
+    null,
+    2,
+    true
+   ],
+   [
+    [
+     "C",
+     "D"
+    ],
+    null,
+    2,
+    true
+   ]
+  ],
+  "removed": [],
+  "trees_up_to_symmetry": null
+ },
+ "degron": {
+  "loops": 1,
+  "complete_complex_forms": true,
+  "binding_orders": [
+   1,
+   24
+  ],
+  "assembly_trees": 2,
+  "allowed_subcomplexes": 10,
+  "asked": [
+   [
+    [
+     "IkBa",
+     "E3"
+    ],
+    0,
+    0,
+    false
+   ],
+   [
+    [
+     "IkBa",
+     "ubiquitin"
+    ],
+    0,
+    0,
+    false
+   ],
+   [
+    [
+     "IkBa",
+     "phosphate",
+     "E3"
+    ],
+    1,
+    2,
+    true
+   ]
+  ],
+  "removed": [
+   [
+    [
+     "phosphate"
+    ],
+    [
+     [
+      "IkBa"
+     ],
+     [
+      "proteasome"
+     ]
+    ]
+   ],
+   [
+    [
+     "E3"
+    ],
+    [
+     [
+      "proteasome"
+     ],
+     [
+      "IkBa",
+      "phosphate"
+     ]
+    ]
+   ]
+  ],
+  "trees_up_to_symmetry": null
+ },
+ "eif3": {
+  "loops": 0,
+  "complete_complex_forms": true,
+  "binding_orders": [
+   6,
+   24
+  ],
+  "assembly_trees": 14,
+  "allowed_subcomplexes": 15,
+  "asked": [
+   [
+    [
+     "Tif34",
+     "Tif35"
+    ],
+    0,
+    5,
+    true
+   ],
+   [
+    [
+     "Prt1",
+     "Tif34"
+    ],
+    3,
+    5,
+    true
+   ]
+  ],
+  "removed": [
+   [
+    [
+     "Tif32"
+    ],
+    [
+     [
+      "Nip1"
+     ],
+     [
+      "Prt1",
+      "Tif34",
+      "Tif35"
+     ]
+    ]
+   ]
+  ],
+  "trees_up_to_symmetry": null
+ },
+ "eif3_alphafold": {
+  "loops": 3,
+  "complete_complex_forms": true,
+  "binding_orders": [
+   24,
+   24
+  ],
+  "assembly_trees": 57,
+  "allowed_subcomplexes": 26,
+  "asked": [
+   [
+    [
+     "Tif34",
+     "Tif35"
+    ],
+    0,
+    12,
+    true
+   ],
+   [
+    [
+     "Prt1",
+     "Tif34"
+    ],
+    6,
+    12,
+    true
+   ]
+  ],
+  "removed": [
+   [
+    [
+     "Tif32"
+    ],
+    [
+     [
+      "Prt1",
+      "Nip1",
+      "Tif34",
+      "Tif35"
+     ]
+    ]
+   ]
+  ],
+  "trees_up_to_symmetry": null
+ },
+ "eif3_misplaced": {
+  "loops": 3,
+  "complete_complex_forms": true,
+  "binding_orders": [
+   24,
+   24
+  ],
+  "assembly_trees": 48,
+  "allowed_subcomplexes": 24,
+  "asked": [
+   [
+    [
+     "Tif34",
+     "Tif35"
+    ],
+    0,
+    0,
+    false
+   ],
+   [
+    [
+     "Prt1",
+     "Tif34"
+    ],
+    6,
+    15,
+    true
+   ]
+  ],
+  "removed": [
+   [
+    [
+     "Tif32"
+    ],
+    [
+     [
+      "Prt1",
+      "Nip1",
+      "Tif35",
+      "Tif34"
+     ]
+    ]
+   ]
+  ],
+  "trees_up_to_symmetry": null
+ },
+ "haemoglobin": {
+  "loops": 2,
+  "complete_complex_forms": true,
+  "binding_orders": null,
+  "assembly_trees": 12,
+  "allowed_subcomplexes": 14,
+  "asked": [
+   [
+    [
+     "alpha1",
+     "beta1"
+    ],
+    null,
+    3,
+    true
+   ],
+   [
+    [
+     "alpha1",
+     "beta2"
+    ],
+    null,
+    3,
+    true
+   ],
+   [
+    [
+     "alpha1",
+     "alpha2"
+    ],
+    null,
+    2,
+    true
+   ],
+   [
+    [
+     "beta1",
+     "beta2"
+    ],
+    null,
+    0,
+    false
+   ]
+  ],
+  "removed": [
+   [
+    [
+     "beta1"
+    ],
+    [
+     [
+      "alpha1",
+      "alpha2",
+      "beta2"
+     ]
+    ]
+   ]
+  ],
+  "trees_up_to_symmetry": 7
+ },
+ "hypotheses": {
+  "grb2_recruitment": [
+   [
+    "phosphotyrosine_rule",
+    1,
+    2,
+    [
+     "Grb2 + Sos"
+    ]
+   ],
+   [
+    "phosphotyrosine",
+    2,
+    2,
+    []
+   ]
+  ],
+  "proteasome_order": [
+   [
+    "proteasome_textbook",
+    0,
+    2,
+    [
+     "13S + beta1",
+     "13S + beta1 + beta5"
+    ]
+   ],
+   [
+    "proteasome",
+    2,
+    2,
+    []
+   ]
+  ],
+  "eif3_interfaces": [
+   [
+    "eif3",
+    3,
+    3,
+    []
+   ],
+   [
+    "eif3_alphafold",
+    3,
+    3,
+    []
+   ],
+   [
+    "eif3_misplaced",
+    2,
+    3,
+    [
+     "Tif34 + Tif35"
+    ]
+   ]
+  ]
+ },
+ "mtorc1": {
+  "loops": 0,
+  "complete_complex_forms": false,
+  "binding_orders": [
+   0,
+   24
+  ],
+  "assembly_trees": 0,
+  "allowed_subcomplexes": 16,
+  "asked": [
+   [
+    [
+     "mTOR",
+     "S6K1"
+    ],
+    0,
+    0,
+    true
+   ],
+   [
+    [
+     "mTOR",
+     "FKBP12-rapamycin"
+    ],
+    0,
+    0,
+    true
+   ],
+   [
+    [
+     "mTOR",
+     "S6K1",
+     "FKBP12-rapamycin"
+    ],
+    0,
+    0,
+    false
+   ]
+  ],
+  "removed": [
+   [
+    [
+     "FKBP12-rapamycin"
+    ],
+    [
+     [
+      "mTOR",
+      "mLST8",
+      "RAPTOR",
+      "S6K1"
+     ]
+    ]
+   ],
+   [
+    [
+     "S6K1"
+    ],
+    [
+     [
+      "mTOR",
+      "mLST8",
+      "RAPTOR",
+      "FKBP12-rapamycin"
+     ]
+    ]
+   ]
+  ],
+  "trees_up_to_symmetry": null
+ },
+ "phosphotyrosine": {
+  "loops": 0,
+  "complete_complex_forms": true,
+  "binding_orders": [
+   1,
+   6
+  ],
+  "assembly_trees": 5,
+  "allowed_subcomplexes": 10,
+  "asked": [
+   [
+    [
+     "Grb2",
+     "Sos"
+    ],
+    0,
+    2,
+    true
+   ],
+   [
+    [
+     "pTyr",
+     "Grb2",
+     "Sos"
+    ],
+    0,
+    2,
+    true
+   ],
+   [
+    [
+     "EGFR",
+     "Grb2"
+    ],
+    0,
+    0,
+    false
+   ]
+  ],
+  "removed": [
+   [
+    [
+     "pTyr"
+    ],
+    [
+     [
+      "EGFR"
+     ],
+     [
+      "Grb2",
+      "Sos"
+     ]
+    ]
+   ]
+  ],
+  "trees_up_to_symmetry": null
+ },
+ "phosphotyrosine_rule": {
+  "loops": 1,
+  "complete_complex_forms": true,
+  "binding_orders": [
+   1,
+   6
+  ],
+  "assembly_trees": 3,
+  "allowed_subcomplexes": 9,
+  "asked": [
+   [
+    [
+     "Grb2",
+     "Sos"
+    ],
+    0,
+    0,
+    false
+   ],
+   [
+    [
+     "EGFR",
+     "Grb2"
+    ],
+    0,
+    0,
+    false
+   ]
+  ],
+  "removed": [
+   [
+    [
+     "pTyr"
+    ],
+    [
+     [
+      "EGFR"
+     ],
+     [
+      "Sos"
+     ]
+    ]
+   ]
+  ],
+  "trees_up_to_symmetry": null
+ },
+ "preq1_riboswitch": {
+  "loops": 2,
+  "complete_complex_forms": false,
+  "binding_orders": [
+   0,
+   24
+  ],
+  "assembly_trees": 0,
+  "allowed_subcomplexes": 13,
+  "asked": [
+   [
+    [
+     "mRNA",
+     "pseudoknot"
+    ],
+    0,
+    0,
+    false
+   ],
+   [
+    [
+     "mRNA",
+     "hairpin",
+     "preQ1",
+     "pseudoknot"
+    ],
+    0,
+    0,
+    true
+   ],
+   [
+    [
+     "mRNA",
+     "hairpin",
+     "preQ1",
+     "30S subunit"
+    ],
+    0,
+    0,
+    true
+   ]
+  ],
+  "removed": [
+   [
+    [
+     "preQ1"
+    ],
+    [
+     [
+      "mRNA",
+      "hairpin",
+      "30S subunit"
+     ]
+    ]
+   ]
+  ],
+  "trees_up_to_symmetry": null
+ },
+ "preq1_riboswitch_free": {
+  "loops": 2,
+  "complete_complex_forms": false,
+  "binding_orders": [
+   0,
+   24
+  ],
+  "assembly_trees": 0,
+  "allowed_subcomplexes": 15,
+  "asked": [
+   [
+    [
+     "mRNA",
+     "hairpin",
+     "pseudoknot"
+    ],
+    0,
+    0,
+    true
+   ],
+   [
+    [
+     "mRNA",
+     "hairpin",
+     "preQ1",
+     "pseudoknot"
+    ],
+    0,
+    0,
+    true
+   ],
+   [
+    [
+     "mRNA",
+     "hairpin",
+     "preQ1",
+     "30S subunit"
+    ],
+    0,
+    0,
+    true
+   ]
+  ],
+  "removed": [
+   [
+    [
+     "preQ1"
+    ],
+    [
+     [
+      "mRNA",
+      "hairpin",
+      "pseudoknot"
+     ],
+     [
+      "mRNA",
+      "hairpin",
+      "30S subunit"
+     ]
+    ]
+   ]
+  ],
+  "trees_up_to_symmetry": null
+ },
+ "proteasome": {
+  "loops": 0,
+  "complete_complex_forms": true,
+  "binding_orders": [
+   6,
+   6
+  ],
+  "assembly_trees": 6,
+  "allowed_subcomplexes": 11,
+  "asked": [
+   [
+    [
+     "13S",
+     "beta1"
+    ],
+    2,
+    2,
+    true
+   ],
+   [
+    [
+     "13S",
+     "beta1",
+     "beta5"
+    ],
+    2,
+    2,
+    true
+   ],
+   [
+    [
+     "13S",
+     "beta5"
+    ],
+    2,
+    2,
+    true
+   ],
+   [
+    [
+     "13S",
+     "beta5",
+     "beta6"
+    ],
+    2,
+    2,
+    true
+   ]
+  ],
+  "removed": [
+   [
+    [
+     "beta6"
+    ],
+    [
+     [
+      "13S",
+      "beta1",
+      "beta5"
+     ]
+    ]
+   ]
+  ],
+  "trees_up_to_symmetry": null
+ },
+ "proteasome_textbook": {
+  "loops": 0,
+  "complete_complex_forms": true,
+  "binding_orders": [
+   1,
+   6
+  ],
+  "assembly_trees": 1,
+  "allowed_subcomplexes": 7,
+  "asked": [
+   [
+    [
+     "13S",
+     "beta1"
+    ],
+    0,
+    0,
+    false
+   ],
+   [
+    [
+     "13S",
+     "beta1",
+     "beta5"
+    ],
+    0,
+    0,
+    false
+   ],
+   [
+    [
+     "13S",
+     "beta5"
+    ],
+    1,
+    1,
+    true
+   ],
+   [
+    [
+     "13S",
+     "beta5",
+     "beta6"
+    ],
+    1,
+    1,
+    true
+   ]
+  ],
+  "removed": [
+   [
+    [
+     "beta6"
+    ],
+    [
+     [
+      "13S",
+      "beta5"
+     ]
+    ]
+   ]
+  ],
+  "trees_up_to_symmetry": null
+ },
+ "ring4": {
+  "loops": 1,
+  "complete_complex_forms": true,
+  "binding_orders": null,
+  "assembly_trees": 10,
+  "allowed_subcomplexes": 13,
+  "asked": [
+   [
+    [
+     "A",
+     "B"
+    ],
+    null,
+    3,
+    true
+   ],
+   [
+    [
+     "B",
+     "C"
+    ],
+    null,
+    3,
+    true
+   ],
+   [
+    [
+     "C",
+     "D"
+    ],
+    null,
+    3,
+    true
+   ],
+   [
+    [
+     "A",
+     "D"
+    ],
+    null,
+    3,
+    true
+   ]
+  ],
+  "removed": [],
+  "trees_up_to_symmetry": null
+ },
+ "ring6": {
+  "loops": 1,
+  "complete_complex_forms": true,
+  "binding_orders": [
+   16,
+   120
+  ],
+  "assembly_trees": 126,
+  "allowed_subcomplexes": 31,
+  "asked": [
+   [
+    [
+     "A",
+     "B",
+     "C"
+    ],
+    4,
+    20,
+    true
+   ]
+  ],
+  "removed": [],
+  "trees_up_to_symmetry": null
+ },
+ "two_triangles": {
+  "loops": 2,
+  "complete_complex_forms": false,
+  "binding_orders": [
+   0,
+   120
+  ],
+  "assembly_trees": 0,
+  "allowed_subcomplexes": 14,
+  "asked": [
+   [
+    [
+     "A",
+     "B",
+     "C"
+    ],
+    0,
+    0,
+    true
+   ]
+  ],
+  "removed": [],
+  "trees_up_to_symmetry": null
+ },
+ "u1_snrnp": {
+  "loops": 10,
+  "complete_complex_forms": true,
+  "binding_orders": [
+   39916800,
+   479001600
+  ],
+  "assembly_trees": 118192684,
+  "allowed_subcomplexes": 1609,
+  "asked": [
+   [
+    [
+     "U1 snRNA",
+     "U1-70K"
+    ],
+    0,
+    0,
+    false
+   ],
+   [
+    [
+     "U1 snRNA",
+     "stem-loop I",
+     "U1-70K"
+    ],
+    1814400,
+    9710568,
+    true
+   ],
+   [
+    [
+     "U1 snRNA",
+     "U1-C"
+    ],
+    0,
+    0,
+    false
+   ]
+  ],
+  "removed": [
+   [
+    [
+     "U1-70K"
+    ],
+    [
+     [
+      "U1 snRNA",
+      "SmB",
+      "SmD1",
+      "SmD2",
+      "SmD3",
+      "SmE",
+      "SmF",
+      "SmG",
+      "U1-A",
+      "stem-loop I",
+      "stem-loop II"
+     ]
+    ]
+   ],
+   [
+    [
+     "SmG"
+    ],
+    [
+     [
+      "U1 snRNA",
+      "SmB",
+      "SmD1",
+      "SmD2",
+      "SmD3",
+      "SmE",
+      "SmF",
+      "U1-70K",
+      "U1-A",
+      "U1-C",
+      "stem-loop I",
+      "stem-loop II"
+     ]
+    ]
+   ]
+  ],
+  "trees_up_to_symmetry": null
+ },
+ "vamp2": {
+  "loops": 3,
+  "complete_complex_forms": true,
+  "binding_orders": [
+   252,
+   5040
+  ],
+  "assembly_trees": 536,
+  "allowed_subcomplexes": 51,
+  "asked": [
+   [
+    [
+     "VAMP2",
+     "SNAP25",
+     "Syntaxin-1A"
+    ],
+    120,
+    240,
+    true
+   ],
+   [
+    [
+     "VAMP2",
+     "Complexin"
+    ],
+    0,
+    0,
+    false
+   ],
+   [
+    [
+     "VAMP2",
+     "Syntaxin-1A"
+    ],
+    0,
+    0,
+    false
+   ]
+  ],
+  "removed": [
+   [
+    [
+     "Syntaxin-1A"
+    ],
+    [
+     [
+      "VAMP2",
+      "SNAP25",
+      "Synaptophysin",
+      "SNCA"
+     ]
+    ]
+   ],
+   [
+    [
+     "Complexin"
+    ],
+    [
+     [
+      "VAMP2",
+      "SNAP25",
+      "Syntaxin-1A",
+      "Munc18-1",
+      "Syt-1",
+      "Synaptophysin",
+      "SNCA"
+     ]
+    ]
+   ]
+  ],
+  "trees_up_to_symmetry": null
+ },
+ "vamp2_site": {
+  "loops": 0,
+  "complete_complex_forms": false,
+  "binding_orders": [
+   0,
+   6
+  ],
+  "assembly_trees": 0,
+  "allowed_subcomplexes": 7,
+  "asked": [
+   [
+    [
+     "VAMP2",
+     "AP180"
+    ],
+    0,
+    0,
+    true
+   ],
+   [
+    [
+     "VAMP2",
+     "SNAP25",
+     "AP180"
+    ],
+    0,
+    0,
+    false
+   ]
+  ],
+  "removed": [
+   [
+    [
+     "SNAP25"
+    ],
+    [
+     [
+      "VAMP2",
+      "AP180"
+     ],
+     [
+      "VAMP2",
+      "CALM"
+     ]
+    ]
+   ]
+  ],
+  "trees_up_to_symmetry": null
+ },
+ "citrate_synthase_hexamer": {
+  "loops": 1,
+  "complete_complex_forms": true,
+  "binding_orders": null,
+  "assembly_trees": 3,
+  "allowed_subcomplexes": 7,
+  "asked": [
+   [
+    [
+     "D1",
+     "D2"
+    ],
+    null,
+    1,
+    true
+   ]
+  ],
+  "removed": [
+   [
+    [
+     "D1"
+    ],
+    [
+     [
+      "D2",
+      "D3"
+     ]
+    ]
+   ]
+  ],
+  "trees_up_to_symmetry": 1,
+  "last_join": [
+   [
+    1,
+    3,
+    3
+   ]
+  ]
+ },
+ "citrate_synthase_18mer": {
+  "loops": 4,
+  "complete_complex_forms": true,
+  "binding_orders": null,
+  "assembly_trees": 29472,
+  "allowed_subcomplexes": 149,
+  "asked": [
+   [
+    [
+     "A1",
+     "A2"
+    ],
+    null,
+    4456,
+    true
+   ],
+   [
+    [
+     "A2",
+     "B3"
+    ],
+    null,
+    6754,
+    true
+   ],
+   [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ],
+    null,
+    3147,
+    true
+   ],
+   [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "B1",
+     "B2",
+     "B3"
+    ],
+    null,
+    1404,
+    true
+   ]
+  ],
+  "removed": [
+   [
+    [
+     "A2"
+    ],
+    [
+     [
+      "A1",
+      "A3",
+      "B1",
+      "B2",
+      "B3",
+      "C1",
+      "C2",
+      "C3"
+     ]
+    ]
+   ]
+  ],
+  "trees_up_to_symmetry": 4922,
+  "last_join": [
+   [
+    1,
+    9,
+    22596
+   ],
+   [
+    2,
+    9,
+    3396
+   ],
+   [
+    3,
+    9,
+    2001
+   ],
+   [
+    4,
+    9,
+    1479
+   ]
+  ]
+ }
+}

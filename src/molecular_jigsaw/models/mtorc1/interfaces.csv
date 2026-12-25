@@ -1,0 +1,5 @@
+protein_a,protein_b,source
+mTOR,mLST8,structure of mTORC1
+mTOR,RAPTOR,structure of mTORC1
+mTOR,S6K1,"recruitment peptide on the FRB region, PDB 5WBH"
+mTOR,FKBP12-rapamycin,"FRB region, PDB 1FAP"

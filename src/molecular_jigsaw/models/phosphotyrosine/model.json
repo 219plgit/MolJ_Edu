@@ -1,0 +1,21 @@
+{
+ "title": "A modification that is read: the phosphate as a bridge piece",
+ "nucleus": "EGFR",
+ "ask": [
+  "Grb2+Sos",
+  "pTyr+Grb2+Sos",
+  "EGFR+Grb2"
+ ],
+ "remove": [
+  "pTyr"
+ ],
+ "background": "An activated receptor carries phosphotyrosines. The adaptor Grb2 binds them with its SH2 domain, and binds the exchange factor Sos with its SH3 domains. Grb2 and Sos are bound to each other before the receptor is activated.",
+ "source": "teaching model; Pawson 2004",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave",
+  "the connector shapes are keys for the declared interfaces, not molecular surfaces",
+  "a receptor has several phosphotyrosines and several readers; the model has one of each",
+  "receptor dimerisation and the kinase reaction are not pieces"
+ ]
+}

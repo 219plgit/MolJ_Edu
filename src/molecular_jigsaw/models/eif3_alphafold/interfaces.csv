@@ -1,0 +1,8 @@
+protein_a,protein_b,score,source
+Tif32,Prt1,195,"native mass spectrometry, Politis et al. 2015; in 10 of 10 AlphaFold 3 predictions"
+Tif32,Nip1,206,"native mass spectrometry, Politis et al. 2015; in 10 of 10 AlphaFold 3 predictions"
+Tif34,Tif35,84,"native mass spectrometry, Politis et al. 2015; in 10 of 10 AlphaFold 3 predictions"
+Prt1,Tif34,73,"native mass spectrometry, Politis et al. 2015; in 10 of 10 AlphaFold 3 predictions"
+Prt1,Tif35,70,in 10 of 10 AlphaFold 3 predictions only
+Prt1,Nip1,60,in 10 of 10 AlphaFold 3 predictions only
+Tif32,Tif35,40,in 10 of 10 AlphaFold 3 predictions only

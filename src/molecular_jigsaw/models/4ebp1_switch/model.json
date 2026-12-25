@@ -1,0 +1,22 @@
+{
+ "title": "A modification that blocks: 4E-BP1 and eIF4E",
+ "ask": [
+  "eIF4E+eIF4G",
+  "eIF4E+4E-BP1",
+  "4E-BP1+phosphate",
+  "eIF4E+4E-BP1+phosphate"
+ ],
+ "remove": [
+  "phosphate",
+  "4E-BP1"
+ ],
+ "background": "eIF4E binds the cap of the messenger RNA. The scaffold eIF4G and the inhibitor 4E-BP1 bind the same surface of eIF4E. When mTORC1 phosphorylates 4E-BP1, it no longer binds eIF4E.",
+ "source": "teaching model; Gingras, Raught and Sonenberg 1999",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave",
+  "the connector shapes are keys for the declared interfaces, not molecular surfaces",
+  "4E-BP1 is phosphorylated at several sites in a fixed order, and release needs more than one; the model has one phosphate piece",
+  "which of two allowed complexes prevails is not answered"
+ ]
+}

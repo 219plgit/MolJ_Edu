@@ -1,0 +1,12 @@
+{
+ "title": "A ring of six: what a fixed description cannot see",
+ "nucleus": "A",
+ "ask": ["A+B+C"],
+ "background": "Six pieces in a ring. Compare it with 'two_triangles', which has the same number of pieces, the same number of interfaces, and the same colours under Weisfeiler-Lehman refinement.",
+ "source": "teaching model",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave",
+  "the connector shapes are keys for the declared interfaces, not molecular surfaces"
+ ]
+}

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite Molecular Jigsaw and the associated papers."
+title: "Molecular Jigsaw"
+version: "1.0"
+date-released: "2026-12-08"
+authors:
+  - family-names: "Liò"
+    given-names: "Maria Teresa"
+  - family-names: "Liò"
+    given-names: "Pietro"
+    orcid: "https://orcid.org/0000-0002-0540-5053"
+license: MIT
+repository-code: "https://github.com/219plgit/PCJ_Edu"

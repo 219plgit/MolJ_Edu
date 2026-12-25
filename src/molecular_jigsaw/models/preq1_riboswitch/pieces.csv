@@ -1,0 +1,6 @@
+name,kind,note,pdb
+mRNA,nucleic acid,the 5' leader: aptamer and then the Shine-Dalgarno sequence,3Q50
+hairpin,fold,a fold of the RNA: two stretches paired,3Q50
+pseudoknot,fold,a second fold: the loop paired with the tail,3Q50
+preQ1,drug,the ligand,3Q50
+30S subunit,complex,,

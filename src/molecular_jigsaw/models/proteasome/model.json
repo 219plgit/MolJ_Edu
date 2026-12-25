@@ -1,0 +1,21 @@
+{
+ "title": "The proteasome core: several observed intermediates",
+ "nucleus": "13S",
+ "ask": [
+  "13S+beta1",
+  "13S+beta1+beta5",
+  "13S+beta5",
+  "13S+beta5+beta6"
+ ],
+ "remove": [
+  "beta6"
+ ],
+ "background": "In the late steps of the assembly of the yeast 20S proteasome, the subunits beta1, beta5 and beta6 join the 13S precursor. Each binds the precursor directly.",
+ "source": "the late-assembly model of the PCJ paper",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave",
+  "the connector shapes are keys for the declared interfaces, not molecular surfaces",
+  "assembly chaperones that bind and are later released are outside a model in which pieces do not leave"
+ ]
+}

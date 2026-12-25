@@ -1,0 +1,19 @@
+{
+ "title": "eIF3 from AlphaFold predictions: predicted interfaces as evidence",
+ "nucleus": "Prt1",
+ "ask": [
+  "Tif34+Tif35",
+  "Prt1+Tif34"
+ ],
+ "remove": [
+  "Tif32"
+ ],
+ "background": "The seven interfaces of the eIF3 core found in all ten AlphaFold 3 predictions. Four are also reported by mass spectrometry; three are predicted only. Scores: residues in the interface.",
+ "source": "table eif3_af3_interactions.csv of PCJ",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave",
+  "the connector shapes are keys for the declared interfaces, not molecular surfaces",
+  "a predicted interface is evidence to be accepted or not; the model does not say whether it is right"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "title": "Haemoglobin: counting by hand",
+ "ask": [
+  "alpha1+beta1",
+  "alpha1+beta2",
+  "alpha1+alpha2",
+  "beta1+beta2"
+ ],
+ "remove": [
+  "beta1"
+ ],
+ "same": [
+  [
+   "alpha1",
+   "alpha2"
+  ],
+  [
+   "beta1",
+   "beta2"
+  ]
+ ],
+ "background": "Human deoxyhaemoglobin has two alpha and two beta chains. Each alpha chain touches both beta chains and the other alpha chain; the two beta chains do not touch.",
+ "source": "PDB 2HHB; interface sizes computed in the PCJ paper",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave",
+  "the connector shapes are keys for the declared interfaces, not molecular surfaces",
+  "the haem groups and oxygen are not pieces; the sizes are those of the deoxy form"
+ ]
+}
