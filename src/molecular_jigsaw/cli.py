@@ -92,9 +92,25 @@ def main(argv=None):
     p.add_argument("structure"); p.add_argument("sites", help="a table you downloaded: chain, residue, kinase and, when given, probability and trust")
     p.add_argument("out"); p.add_argument("--names", default="", help="names for the chains, e.g. A=4E-BP1,B=eIF4E"); p.add_argument("--nucleus"); p.add_argument("--cutoff", type=float, default=5.0)
     p = sub.add_parser("check", help="recompute the answers of every built-in model and compare them with the stored values")
+    from .probability_tree import MODELS, report
+    p = sub.add_parser("probability", help="evaluate a teaching probability tree and exact outcome attribution")
+    p.add_argument("model", choices=sorted(MODELS)); p.add_argument("--set", action="append", default=[], metavar="PARAM=VALUE")
+    p.add_argument("--library", help="path to original Genewein-derived Python library")
+    p.add_argument("--observe"); p.add_argument("--intervene"); p.add_argument("--counterfactual", action="store_true"); p.add_argument("--out", help="export tactile event tiles and accessible materials")
     a = ap.parse_args(argv)
     try:
-        if a.cmd == "list":
+        if a.cmd == "probability":
+            if a.out:
+                from .probability_materials import export
+                export(a.model,a.out)
+            if a.library:
+                from .causal import load_library, query
+                if a.set: raise ValueError("--set is separate from causal queries")
+                print(json.dumps(query(load_library(a.library),a.model,a.observe,a.intervene,a.counterfactual),indent=2))
+            else:
+                if a.observe or a.intervene or a.counterfactual: raise ValueError("Causal queries require --library")
+                print(json.dumps(report(a.model, dict(x.split("=",1) for x in a.set)), default=float, indent=2))
+        elif a.cmd == "list":
             for n in builtin_names(): print(f"{n:22s} {EduModel.builtin(n).title}")
             from .hypotheses import builtin_sets
             print("\nsets of hypotheses (moljigsaw hypotheses NAME OUT):")

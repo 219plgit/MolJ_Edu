@@ -1,8 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite Molecular Jigsaw and the associated papers."
-title: "Molecular Jigsaw"
-version: "1.0"
-date-released: "2026-12-08"
+title: "Molecular Jigsaw Education"
+version: "1.2.0"
 authors:
   - family-names: "Liò"
     given-names: "Maria Teresa"

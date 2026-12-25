@@ -1,4 +1,4 @@
-# Molecular Jigsaw
+# Molecular Jigsaw Education
 
 Teaching materials for protein and RNA–protein complexes, generated from an executable assembly model.
 
@@ -260,3 +260,26 @@ python -m pytest
 ## Citation and licence
 
 Please cite the Molecular_Jigsaw paper and the PCJ paper (see `CITATION.cff`). MIT licence.
+
+## Desktop interface (1.1 release candidate)
+
+Install with `python -m pip install ".[gui,structure,test]"` and launch `moljigsaw-gui`.
+The five tabs provide model inspection, sequential assembly by selecting pieces, exact answers and hypothesis exports, structure/table imports, and teaching packs. The Build view is a graph, not a physical drag-and-drop puzzle. Imported models are written to disk; editing and loading custom models in the GUI are future work. The Qt interface requires desktop testing before release.
+
+### Advanced probability exercises (1.2)
+
+`moljigsaw probability quality_control` or `moljigsaw probability grb2` returns JSON with reference and alternative outcome probabilities and exact Shapley parameter attributions. Override an alternative parameter with `--set degradation=0.5` (quality control). Values are hypothetical, not calibrated rates. The implementation uses finite binary trees and rational arithmetic, inspired by probability-tree reasoning (Genewein et al., 2020); it does not incorporate their original code or implement formal causal counterfactual inference. The existing assembly engine is unchanged. Automatic assembly-to-tree conversion and GUI integration are not yet provided.
+
+### Causal probability trees and accessible output (v1.2)
+The optional adapter uses the original user-supplied Genewein-derived `PDT_codes_DEEPMIND.py` (not redistributed; provenance/licence must be checked). Install its dependencies `numpy matplotlib graphviz` and supply the local file explicitly. Only load trusted Python files.
+
+```sh
+moljigsaw probability quality_control --library /path/to/PDT_codes_DEEPMIND.py --observe misfolding=yes
+moljigsaw probability grb2 --library /path/to/PDT_codes_DEEPMIND.py --intervene phosphorylation=no
+moljigsaw probability grb2 --library /path/to/PDT_codes_DEEPMIND.py --observe outcome=Recruited --intervene phosphorylation=no --counterfactual
+moljigsaw probability quality_control --out probability_pack
+moljigsaw pack haemoglobin haemoglobin_pack --accessible --solid
+```
+The probability pack contains tactile STL event tokens with raised Braille letter identifiers, a text key, accessible HTML and teacher answers. Duplicate tokens as needed. These are not a connected tree board. The standard molecular pack provides keyed pieces, STL and 3MF plates. Physical printability and Braille usability require specialist evaluation. The adapter exposes the original library's conditioning, intervention and counterfactual operations; it does not establish biological causal validity. Parameter-based Shapley attribution remains separate. The two example models were checked against the supplied library, not independently downloaded upstream code.
+
+Educational settings overlap: Level 1 middle–high school (physical recognition); Level 2 high school–undergraduate (mechanisms and perturbations); Level 3 undergraduate–postgraduate (probability, causal reasoning and attribution). Accessibility applies throughout.
