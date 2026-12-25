@@ -1,0 +1,16 @@
+{
+ "title": "A ring of four: scores can rank the trees",
+ "ask": [
+  "A+B",
+  "B+C",
+  "C+D",
+  "A+D"
+ ],
+ "background": "Four pieces in a ring, with a score on each interface.",
+ "source": "teaching model",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave",
+  "the connector shapes are keys for the declared interfaces, not molecular surfaces"
+ ]
+}

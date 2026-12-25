@@ -1,0 +1,14 @@
+name,kind,note,pdb
+U1 snRNA,nucleic acid,164 nucleotides; stem-loops I and II and the Sm site lie along it,4PJO
+SmB,protein,,4PJO
+SmD1,protein,,4PJO
+SmD2,protein,,4PJO
+SmD3,protein,,4PJO
+SmE,protein,,4PJO
+SmF,protein,,4PJO
+SmG,protein,,4PJO
+U1-70K,protein,binds stem-loop I,4PJO
+U1-A,protein,binds stem-loop II,4PJO
+U1-C,protein,held through U1-70K and the Sm core,4PJO
+stem-loop I,fold,a fold of the RNA: two stretches paired,4PJO
+stem-loop II,fold,a fold of the RNA: two stretches paired,4PJO

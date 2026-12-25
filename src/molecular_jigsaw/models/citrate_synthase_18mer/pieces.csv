@@ -1,0 +1,10 @@
+name,kind,note
+A1,protein,"dimer of two chains, hexamer A"
+A2,protein,"dimer of two chains, hexamer A"
+A3,protein,"dimer of two chains, hexamer A"
+B1,protein,"dimer of two chains, hexamer B"
+B2,protein,"dimer of two chains, hexamer B"
+B3,protein,"dimer of two chains, hexamer B"
+C1,protein,"dimer of two chains, hexamer C"
+C2,protein,"dimer of two chains, hexamer C"
+C3,protein,"dimer of two chains, hexamer C"

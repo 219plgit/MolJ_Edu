@@ -1,0 +1,13 @@
+protein_a,protein_b,source
+A1,A2,"interface between two dimers of one hexamer; Sendker et al. 2024, Nature 628:894 (cryo-EM of S. elongatus citrate synthase)"
+A2,A3,"interface between two dimers of one hexamer; Sendker et al. 2024, Nature 628:894 (cryo-EM of S. elongatus citrate synthase)"
+A3,A1,"interface between two dimers of one hexamer; Sendker et al. 2024, Nature 628:894 (cryo-EM of S. elongatus citrate synthase)"
+B1,B2,"interface between two dimers of one hexamer; Sendker et al. 2024, Nature 628:894 (cryo-EM of S. elongatus citrate synthase)"
+B2,B3,"interface between two dimers of one hexamer; Sendker et al. 2024, Nature 628:894 (cryo-EM of S. elongatus citrate synthase)"
+B3,B1,"interface between two dimers of one hexamer; Sendker et al. 2024, Nature 628:894 (cryo-EM of S. elongatus citrate synthase)"
+C1,C2,"interface between two dimers of one hexamer; Sendker et al. 2024, Nature 628:894 (cryo-EM of S. elongatus citrate synthase)"
+C2,C3,"interface between two dimers of one hexamer; Sendker et al. 2024, Nature 628:894 (cryo-EM of S. elongatus citrate synthase)"
+C3,C1,"interface between two dimers of one hexamer; Sendker et al. 2024, Nature 628:894 (cryo-EM of S. elongatus citrate synthase)"
+A2,B3,"interface between dimers of two hexamers; Sendker et al. 2024, Nature 628:894 (cryo-EM of S. elongatus citrate synthase)"
+B2,C3,"interface between dimers of two hexamers; Sendker et al. 2024, Nature 628:894 (cryo-EM of S. elongatus citrate synthase)"
+C2,A3,"interface between dimers of two hexamers; Sendker et al. 2024, Nature 628:894 (cryo-EM of S. elongatus citrate synthase)"

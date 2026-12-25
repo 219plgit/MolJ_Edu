@@ -1,0 +1,4 @@
+rule,first,second,reason
+dependency,hairpin,preQ1,the ligand binds the folded hairpin
+dependency,hairpin,pseudoknot,the pseudoknot folds over a hairpin that is already closed
+competition,pseudoknot,30S subunit,the pseudoknot pairs with the Shine-Dalgarno sequence and hides it

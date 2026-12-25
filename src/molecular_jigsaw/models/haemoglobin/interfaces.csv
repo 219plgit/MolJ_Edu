@@ -1,0 +1,6 @@
+protein_a,protein_b,score,source
+alpha1,beta1,489,atom pairs within 5 A in PDB 2HHB
+alpha2,beta2,505,atom pairs within 5 A in PDB 2HHB
+beta1,alpha2,359,atom pairs within 5 A in PDB 2HHB
+alpha1,beta2,348,atom pairs within 5 A in PDB 2HHB
+alpha1,alpha2,111,atom pairs within 5 A in PDB 2HHB

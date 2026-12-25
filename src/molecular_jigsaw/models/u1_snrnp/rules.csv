@@ -1,0 +1,4 @@
+rule,first,second,reason
+dependency,U1-70K,U1-C,U1-C joins after U1-70K is in place
+dependency,stem-loop I,U1-70K,U1-70K binds stem-loop I only once the stem is folded
+dependency,stem-loop II,U1-A,U1-A binds stem-loop II only once the stem is folded

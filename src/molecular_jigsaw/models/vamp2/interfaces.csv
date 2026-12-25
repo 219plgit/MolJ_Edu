@@ -1,0 +1,11 @@
+protein_a,protein_b,source
+VAMP2,SNAP25,"PDB 1KIL, 5W5C, 3C98 and the literature, as encoded in the PCJ paper"
+VAMP2,Syntaxin-1A,"PDB 1KIL, 5W5C, 3C98 and the literature, as encoded in the PCJ paper"
+SNAP25,Syntaxin-1A,"PDB 1KIL, 5W5C, 3C98 and the literature, as encoded in the PCJ paper"
+Syntaxin-1A,Munc18-1,"PDB 1KIL, 5W5C, 3C98 and the literature, as encoded in the PCJ paper"
+VAMP2,Complexin,"PDB 1KIL, 5W5C, 3C98 and the literature, as encoded in the PCJ paper"
+Syntaxin-1A,Complexin,"PDB 1KIL, 5W5C, 3C98 and the literature, as encoded in the PCJ paper"
+SNAP25,Syt-1,"PDB 1KIL, 5W5C, 3C98 and the literature, as encoded in the PCJ paper"
+Syntaxin-1A,Syt-1,"PDB 1KIL, 5W5C, 3C98 and the literature, as encoded in the PCJ paper"
+VAMP2,Synaptophysin,"PDB 1KIL, 5W5C, 3C98 and the literature, as encoded in the PCJ paper"
+VAMP2,SNCA,"PDB 1KIL, 5W5C, 3C98 and the literature, as encoded in the PCJ paper"

@@ -1,0 +1,20 @@
+{
+ "title": "The proteasome core with the textbook order imposed",
+ "nucleus": "13S",
+ "ask": [
+  "13S+beta1",
+  "13S+beta1+beta5",
+  "13S+beta5",
+  "13S+beta5+beta6"
+ ],
+ "remove": [
+  "beta6"
+ ],
+ "background": "The same model with the order beta5, beta6, beta1 imposed as binding dependencies. The reported contacts do not establish this order.",
+ "source": "the late-assembly model of the PCJ paper",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave",
+  "the connector shapes are keys for the declared interfaces, not molecular surfaces"
+ ]
+}

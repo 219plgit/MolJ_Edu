@@ -1,0 +1,3 @@
+rule,first,second,reason
+dependency,beta5,beta6,"the textbook order, an assumption"
+dependency,beta6,beta1,"the textbook order, an assumption"

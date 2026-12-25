@@ -1,0 +1,22 @@
+{
+ "title": "U1 snRNP: a ring that closes around an RNA",
+ "nucleus": "U1 snRNA",
+ "ask": [
+  "U1 snRNA+U1-70K",
+  "U1 snRNA+stem-loop I+U1-70K",
+  "U1 snRNA+U1-C"
+ ],
+ "remove": [
+  "U1-70K",
+  "SmG"
+ ],
+ "background": "U1 snRNP recognises the 5' splice site. Seven Sm proteins close a ring around the Sm site of the RNA, in the order D1-D2-F-E-G-D3-B; U1-70K binds stem-loop I, U1-A stem-loop II, and U1-C is held through U1-70K and the Sm core. A fold of the RNA is a piece of its own: a protein that reads a stem-loop binds only after the stem is closed.",
+ "source": "teaching model; PDB 4PJO",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave",
+  "the connector shapes are keys for the declared interfaces, not molecular surfaces",
+  "the RNA is one piece and a fold is another: a fold enters the model from evidence, as an interface does, and is not predicted from the sequence",
+  "the SMN complex, which assembles the Sm ring in the cell, is not in the model"
+ ]
+}

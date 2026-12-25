@@ -1,0 +1,6 @@
+name,kind,note,pdb
+mTOR,protein,kinase,
+mLST8,protein,,
+RAPTOR,protein,,
+S6K1,protein,substrate,5WBH
+FKBP12-rapamycin,drug,the drug rapamycin bound to FKBP12,1FAP

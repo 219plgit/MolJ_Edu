@@ -1,0 +1,4 @@
+protein_a,protein_b,source
+EGFR,pTyr,the kinase of the receptor adds the phosphate
+pTyr,Grb2,the SH2 domain of Grb2 reads the phosphotyrosine
+Grb2,Sos,the SH3 domains of Grb2 bind Sos

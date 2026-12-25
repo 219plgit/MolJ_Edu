@@ -1,0 +1,21 @@
+{
+ "title": "A preQ1 riboswitch, read from the structure without the ligand",
+ "nucleus": "mRNA",
+ "ask": [
+  "mRNA+hairpin+pseudoknot",
+  "mRNA+hairpin+preQ1+pseudoknot",
+  "mRNA+hairpin+preQ1+30S subunit"
+ ],
+ "remove": [
+  "preQ1"
+ ],
+ "background": "The same riboswitch as in preq1_riboswitch, with one rule fewer. The structure without the ligand shows the same compact fold, so the pseudoknot is not made to wait for preQ1.",
+ "source": "teaching model of a class I preQ1 riboswitch; PDB 3Q51",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave: the pseudoknot does not open again",
+  "the connector shapes are keys for the declared interfaces, not molecular surfaces",
+  "the RNA is one piece and a fold is another: a fold enters the model from evidence, as an interface does, and is not predicted from the sequence",
+  "with or without the ligand both states can exist here: the ligand shifts how often each occurs, and the model holds no amounts"
+ ]
+}

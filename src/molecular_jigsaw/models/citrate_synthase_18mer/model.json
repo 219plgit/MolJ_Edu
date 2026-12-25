@@ -1,0 +1,35 @@
+{
+ "title": "Citrate synthase 18-mer: which part comes off first?",
+ "ask": [
+  "A1+A2",
+  "A2+B3",
+  "A1+A2+A3",
+  "A1+A2+A3+B1+B2+B3"
+ ],
+ "remove": [
+  "A2"
+ ],
+ "same": [
+  [
+   "A1",
+   "A2",
+   "A3",
+   "B1",
+   "B2",
+   "B3",
+   "C1",
+   "C2",
+   "C3"
+  ]
+ ],
+ "background": "Three hexamers of citrate synthase join into a triangle of eighteen chains. Each hexamer is a ring of three dimers (A1, A2, A3 and so on); neighbouring hexamers are held by one interface between two of their dimers, and the three corner dimers (A1, B1, C1) touch only their own ring. Mass photometry of single complexes sees parts of two, four, six and eight chains leave, a dimer most often. Each piece is one dimer, so a part of two pieces has four chains.",
+ "source": "Sendker et al. 2024, Nature 628:894 (cryo-EM of S. elongatus citrate synthase); O'Shea et al. 2026, bioRxiv 10.64898/2026.11.14.766467 (mass photometry)",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave",
+  "the connector shapes are keys for the declared interfaces, not molecular surfaces",
+  "each piece is a dimer of two chains: a single chain leaving the complex, which the experiment also sees, cannot be shown",
+  "the model counts ways of building; an experiment that takes the complex apart is compared with the last join, read backwards"
+ ],
+ "take_apart": true
+}

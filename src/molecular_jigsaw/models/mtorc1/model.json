@@ -1,0 +1,21 @@
+{
+ "title": "mTORC1: a drug as a competitor",
+ "nucleus": "mTOR",
+ "ask": [
+  "mTOR+S6K1",
+  "mTOR+FKBP12-rapamycin",
+  "mTOR+S6K1+FKBP12-rapamycin"
+ ],
+ "remove": [
+  "FKBP12-rapamycin",
+  "S6K1"
+ ],
+ "background": "mTOR binds mLST8 and RAPTOR. Its FRB region binds either a recruitment peptide of the substrate S6K1 or the complex of the drug rapamycin with FKBP12.",
+ "source": "the mTORC1 model of the PCJ paper",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave",
+  "the connector shapes are keys for the declared interfaces, not molecular surfaces",
+  "rapamycin does not block every substrate equally; the model shows only the competition at one site"
+ ]
+}

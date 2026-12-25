@@ -1,0 +1,22 @@
+{
+ "title": "The SNARE machinery around VAMP2: rules",
+ "nucleus": "VAMP2",
+ "ask": [
+  "VAMP2+SNAP25+Syntaxin-1A",
+  "VAMP2+Complexin",
+  "VAMP2+Syntaxin-1A"
+ ],
+ "remove": [
+  "Syntaxin-1A",
+  "Complexin"
+ ],
+ "background": "VAMP2 is the vesicle protein of synaptic fusion. With SNAP25 and syntaxin-1A it forms the core that drives fusion; complexin and synaptotagmin-1 (Syt-1) regulate it.",
+ "source": "the seating model of the PCJ paper",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave",
+  "the connector shapes are keys for the declared interfaces, not molecular surfaces",
+  "SNAP25 contributes two helices and is one piece here",
+  "the membranes are not in the model"
+ ]
+}

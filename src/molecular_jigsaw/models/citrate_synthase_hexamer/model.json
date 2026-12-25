@@ -1,0 +1,26 @@
+{
+ "title": "Citrate synthase hexamer: three identical pieces in a ring",
+ "ask": [
+  "D1+D2"
+ ],
+ "remove": [
+  "D1"
+ ],
+ "same": [
+  [
+   "D1",
+   "D2",
+   "D3"
+  ]
+ ],
+ "background": "Citrate synthase of the cyanobacterium Synechococcus elongatus is built from dimers. Three dimers form a ring, the hexamer. Mass photometry of single hexamers sees a dimer leave and a tetramer stay: in the model these are the two sides of the only way to split the ring. Each piece is one dimer.",
+ "source": "Sendker et al. 2024, Nature 628:894 (cryo-EM of S. elongatus citrate synthase); O'Shea et al. 2026, bioRxiv 10.64898/2026.11.14.766467 (mass photometry)",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave",
+  "the connector shapes are keys for the declared interfaces, not molecular surfaces",
+  "each piece is a dimer of two chains: a single chain leaving the complex, which the experiment also sees, cannot be shown",
+  "the model counts ways of building; an experiment that takes the complex apart is compared with the last join, read backwards"
+ ],
+ "take_apart": true
+}

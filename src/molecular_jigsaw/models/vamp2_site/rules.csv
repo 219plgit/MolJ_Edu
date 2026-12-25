@@ -1,0 +1,4 @@
+rule,first,second,reason
+competition,SNAP25,AP180,the same site of VAMP2
+competition,SNAP25,CALM,the same site of VAMP2
+competition,AP180,CALM,the same site of VAMP2

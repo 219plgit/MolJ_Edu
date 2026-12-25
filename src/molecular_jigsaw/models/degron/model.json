@@ -1,0 +1,22 @@
+{
+ "title": "Modifications in sequence: the degradation of IkBa",
+ "nucleus": "IkBa",
+ "ask": [
+  "IkBa+E3",
+  "IkBa+ubiquitin",
+  "IkBa+phosphate+E3"
+ ],
+ "remove": [
+  "phosphate",
+  "E3"
+ ],
+ "background": "IkBa holds the transcription factor NF-kB in the cytoplasm. A kinase phosphorylates two serines of IkBa; an E3 ubiquitin ligase reads the phosphorylated motif and attaches ubiquitin; the proteasome degrades the ubiquitinated protein.",
+ "source": "teaching model; Karin and Ben-Neriah 2000",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave",
+  "the connector shapes are keys for the declared interfaces, not molecular surfaces",
+  "the kinase, the ubiquitin-conjugating enzymes and the chain of ubiquitins are reduced to pieces and rules",
+  "NF-kB itself is not in the model"
+ ]
+}

@@ -1,0 +1,6 @@
+protein_a,protein_b,source
+IkBa,phosphate,phosphates added by the IKK kinase
+IkBa,E3,the E3 ligase reads the phosphorylated motif
+phosphate,E3,the E3 ligase reads the phosphorylated motif
+IkBa,ubiquitin,ubiquitin chain attached by the E3 ligase
+ubiquitin,proteasome,ubiquitin receptors of the proteasome

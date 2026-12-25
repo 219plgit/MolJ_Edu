@@ -1,0 +1,19 @@
+{
+ "title": "One site of VAMP2, three partners: competition",
+ "nucleus": "VAMP2",
+ "ask": [
+  "VAMP2+AP180",
+  "VAMP2+SNAP25+AP180"
+ ],
+ "remove": [
+  "SNAP25"
+ ],
+ "background": "SNAP25, AP180 and CALM bind the same site of VAMP2. Only the state with SNAP25 leads to fusion; AP180 and CALM retrieve VAMP2 from the membrane.",
+ "source": "the VAMP2 board of the PCJ paper",
+ "left_out": [
+  "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
+  "a piece, once added, does not leave",
+  "the connector shapes are keys for the declared interfaces, not molecular surfaces",
+  "which partner prevails depends on amounts and affinities, which are not in the model"
+ ]
+}
