@@ -97,9 +97,54 @@ def main(argv=None):
     p.add_argument("model", choices=sorted(MODELS)); p.add_argument("--set", action="append", default=[], metavar="PARAM=VALUE")
     p.add_argument("--library", help="path to original Genewein-derived Python library")
     p.add_argument("--observe"); p.add_argument("--intervene"); p.add_argument("--counterfactual", action="store_true"); p.add_argument("--out", help="export tactile event tiles and accessible materials")
+    p = sub.add_parser("assembly-probability", help="derive a probability tree directly from binding rules")
+    p.add_argument("model"); p.add_argument("--pair", nargs=2, required=True, metavar=("FIRST","SECOND"))
+    p.add_argument("--policy", choices=("next","complete"), default="next")
+    p.add_argument("--weight", action="append", default=[], metavar="PIECE=VALUE", help="hypothetical relative selection weight; next policy only")
+    p.add_argument("--out", help="export accessible teaching pack and compact tree PDF")
+    p.add_argument("--library", help="path to supplied Genewein-derived Python library")
+    p.add_argument("--observe"); p.add_argument("--intervene"); p.add_argument("--counterfactual", action="store_true")
+    p = sub.add_parser("evidence-probability", help="integrate condition-matched next-event measurement counts")
+    p.add_argument("model"); p.add_argument("measurements", help="CSV of classified next-event counts and calibration")
+    p.add_argument("--pair", nargs=2, required=True, metavar=("FIRST","SECOND"))
+    p.add_argument("--condition", required=True, help="exact condition label; different conditions are not pooled")
+    p.add_argument("--alpha", type=float, default=1.0, help="symmetric Dirichlet prior (default 1)")
+    p.add_argument("--unmeasured", choices=("fixed","prior"), default="fixed", help="hold unmeasured branches uniform or propagate prior uncertainty")
+    p.add_argument("--draws",type=int,default=1500)
+    p.add_argument("--seed",type=int,default=17)
+    p.add_argument("--library", help="optional Genewein-derived Python library for posterior-mean comparison")
+    p.add_argument("--out", help="save JSON, accessible HTML and comparison PDF")
+    p = sub.add_parser("conservation", help="generate the cross-species haemoglobin conservation activity")
+    p.add_argument("case", choices=["haemoglobin"]); p.add_argument("out")
     a = ap.parse_args(argv)
     try:
-        if a.cmd == "probability":
+        if a.cmd == "conservation":
+            from .conservation import write_materials
+            data = write_materials(a.out)
+            print(json.dumps({"reference": data["reference"], "contact_presence": data["contact_presence"]}, indent=2))
+        elif a.cmd == "evidence-probability":
+            from .evidence_probability import run, write_report
+            from .causal import load_library
+            lib=load_library(a.library) if a.library else None
+            data=run(EduModel.load(a.model),a.pair,a.measurements,a.condition,a.alpha,a.unmeasured,a.draws,a.seed,lib)
+            if a.out: write_report(data,a.out)
+            print(json.dumps(data,indent=2))
+        elif a.cmd == "assembly-probability":
+            from .assembly_probability import AssemblyTree, attribution
+            model=EduModel.load(a.model); weights=dict(x.split("=",1) for x in a.weight)
+            tree=AssemblyTree(model,a.pair,a.policy,weights)
+            data=tree.report()
+            if weights: data["attribution"]=attribution(model,a.pair,weights)
+            if a.library:
+                from .causal import load_library
+                data["library_comparison"]=tree.compare_library(load_library(a.library),a.observe,a.intervene,a.counterfactual)
+            elif a.observe or a.intervene or a.counterfactual:
+                raise ValueError("Reference-library queries require --library")
+            if a.out:
+                from .assembly_probability_materials import export
+                export(model,a.pair,a.out,a.policy,weights)
+            print(json.dumps(data,default=str,indent=2))
+        elif a.cmd == "probability":
             if a.out:
                 from .probability_materials import export
                 export(a.model,a.out)

@@ -1,0 +1,9 @@
+a: phosphorylation
+b: binding
+c: Recruited
+d: Not recruited
+Hypothetical teaching probabilities. Arrange event tiles in a tree; use duplicate tiles for repeated events.
+Reference parameters:
+phosphorylation: 0.6
+binding: 0.8
+Predict outcomes before consulting the teacher key.

@@ -1,5 +1,7 @@
 # Molecular Jigsaw Education
 
+Pietro Liò and Maria Teresa Liò contributed equally to this work.
+
 Teaching materials for protein and RNA–protein complexes, generated from an executable assembly model.
 
 Molecular Jigsaw is the teaching software built on Protein Complex Jigsaw (PCJ). It is distributed
@@ -14,6 +16,8 @@ The calculation is the exact engine of the research software, included here unch
 The principle is method → tool → education: what is taught is what is computed.
 
 ## Install
+
+Clone the education repository: `git clone https://github.com/219plgit/MolJ_Edu.git` and enter `MolJ_Edu`.
 
 ```
 python -m pip install .                 # Python 3.9 or later; needs matplotlib
@@ -31,6 +35,24 @@ moljigsaw check                           # recompute every built-in model and c
 ```
 
 A pack holds `pieces_student.pdf`, `pieces_teacher.pdf`, `card.pdf`, `worksheet.pdf`, `answers.pdf` and `answers.json`.
+
+## Evolutionary conservation and binding
+
+```bash
+moljigsaw conservation haemoglobin OUT
+```
+
+This optional undergraduate activity generates a colour-coded comparison card and an accessible
+HTML worksheet in `student/`, plus separate answers and the full alignment/contact report in
+`teacher/`. Tile fill indicates whole-chain sequence identity relative to human 2HHB; printed
+percentages give the same information. Solid teal connectors identify contacts recorded in all
+three selected structures; dashed orange connectors identify those recorded only in a subset.
+The original PCJ interface-size table and RCSB PDB entity sequences are bundled in
+`src/molecular_jigsaw/models/conservation/`, with their provenance. The Needleman–Wunsch
+alignment uses match +1, mismatch −1 and gap −2; ties prefer diagonal/up/left. The cards are
+intended to accompany the standard haemoglobin pack. Structural contact retention is not
+a phylogenetic conservation estimate, binding affinity, or proof of conserved assembly order.
+This command-line activity is included in the v1.2 source package.
 
 ## Two halves
 
@@ -184,7 +206,7 @@ A piece carries the name of its protein and, where `pieces.csv` gives one in the
 structure in the Protein Data Bank that holds it, printed as `PDB 1KIL` under the name. A student can type the
 code at rcsb.org and see the molecule the piece stands for. In the built-in models a piece has a code only
 where the sources of the model name the structure: the SNARE pieces carry 1KIL, 5W5C and 3C98, haemoglobin
-2HHB, the proteasome precursors 9RLA and 9RM0, the U1 snRNP 4PJO, the riboswitch 3Q50 and 3Q51. A piece with
+2HHB, the proteasome precursors 9RLA and 9RM0, the U1 snRNP 4PJO (minimal particle) and 4PKD (U1-70K/U1-A RNA-binding subcomplexes), the riboswitch 3Q50 and 3Q51. A piece with
 no code, such as synaptophysin, has no structure among the sources.
 
 ## Taking a complex apart
@@ -261,17 +283,17 @@ python -m pytest
 
 Please cite the Molecular_Jigsaw paper and the PCJ paper (see `CITATION.cff`). MIT licence.
 
-## Desktop interface (1.1 release candidate)
+## Desktop interface (v1.2)
 
 Install with `python -m pip install ".[gui,structure,test]"` and launch `moljigsaw-gui`.
-The five tabs provide model inspection, sequential assembly by selecting pieces, exact answers and hypothesis exports, structure/table imports, and teaching packs. The Build view is a graph, not a physical drag-and-drop puzzle. Imported models are written to disk; editing and loading custom models in the GUI are future work. The Qt interface requires desktop testing before release.
+The desktop tabs provide model inspection, sequential assembly by selecting pieces, exact answers and hypothesis exports, structure/table imports, teaching packs, and a Probability tab. The Build view is a graph, not a physical drag-and-drop puzzle. Imported models are written to disk; editing and loading custom models in the GUI are future work. The Qt interface has passed an offscreen smoke test; native desktop testing is still needed.
 
 ### Advanced probability exercises (1.2)
 
-`moljigsaw probability quality_control` or `moljigsaw probability grb2` returns JSON with reference and alternative outcome probabilities and exact Shapley parameter attributions. Override an alternative parameter with `--set degradation=0.5` (quality control). Values are hypothetical, not calibrated rates. The implementation uses finite binary trees and rational arithmetic, inspired by probability-tree reasoning (Genewein et al., 2020); it does not incorporate their original code or implement formal causal counterfactual inference. The existing assembly engine is unchanged. Automatic assembly-to-tree conversion and GUI integration are not yet provided.
+`moljigsaw probability quality_control` or `moljigsaw probability grb2` returns JSON with reference and alternative outcome probabilities and exact Shapley parameter attributions. Override an alternative parameter with `--set degradation=0.5` (quality control). Values are hypothetical, not calibrated rates. The implementation uses finite binary trees and rational arithmetic, inspired by probability-tree reasoning (Genewein et al., 2020); it does not incorporate their original code or implement formal causal counterfactual inference. The existing assembly engine is unchanged. The separate assembly probability adapter below derives trees from exact assembly rules and is also accessible in the desktop GUI.
 
 ### Causal probability trees and accessible output (v1.2)
-The optional adapter uses the original user-supplied Genewein-derived `PDT_codes_DEEPMIND.py` (not redistributed; provenance/licence must be checked). Install its dependencies `numpy matplotlib graphviz` and supply the local file explicitly. Only load trusted Python files.
+The optional adapter follows [Genewein et al. (2020)](https://arxiv.org/abs/2010.12237) and uses the original user-supplied Genewein-derived `PDT_codes_DEEPMIND.py` (not redistributed; provenance/licence must be checked). Install its dependencies `numpy matplotlib graphviz` and supply the local file explicitly. Only load trusted Python files.
 
 ```sh
 moljigsaw probability quality_control --library /path/to/PDT_codes_DEEPMIND.py --observe misfolding=yes
@@ -283,3 +305,138 @@ moljigsaw pack haemoglobin haemoglobin_pack --accessible --solid
 The probability pack contains tactile STL event tokens with raised Braille letter identifiers, a text key, accessible HTML and teacher answers. Duplicate tokens as needed. These are not a connected tree board. The standard molecular pack provides keyed pieces, STL and 3MF plates. Physical printability and Braille usability require specialist evaluation. The adapter exposes the original library's conditioning, intervention and counterfactual operations; it does not establish biological causal validity. Parameter-based Shapley attribution remains separate. The two example models were checked against the supplied library, not independently downloaded upstream code.
 
 Educational settings overlap: Level 1 middle–high school (physical recognition); Level 2 high school–undergraduate (mechanisms and perturbations); Level 3 undergraduate–postgraduate (probability, causal reasoning and attribution). Accessibility applies throughout.
+
+### Probability trees from molecular assembly rules
+
+Choose two non-nucleus partners, for example SNAP25 and synaptophysin in the
+eight-piece VAMP2 model. The two order outcomes refer to completed trajectories;
+an incomplete trajectory is a separate outcome.
+
+```bash
+moljigsaw assembly-probability vamp2 --pair SNAP25 Synaptophysin
+moljigsaw assembly-probability vamp2 --pair SNAP25 Synaptophysin --policy complete
+moljigsaw assembly-probability vamp2 --pair SNAP25 Synaptophysin --weight SNAP25=2 --weight Synaptophysin=1/2 --out VAMP2_probability
+```
+
+Equal next-event sampling chooses uniformly over permitted additions, including
+branches that cannot complete. Equal complete-path sampling gives each legal
+complete order equal probability and is undefined when none exists. The exact
+VAMP2 model has 252 complete orders and 40 reachable partial complexes.
+The probability that SNAP25 precedes synaptophysin is 1/2 or 5/6, respectively.
+The weighted example gives 4/5, and exact Shapley values attribute +3/20 to
+each weight change. A weight of zero blocks a piece. Weights are teaching
+assumptions, not measured concentrations, rates, or AlphaFold confidence.
+JSON uses exact fractions as strings.
+
+The optional reference-library adapter supports observations, admissible
+first-event interventions, and explicit counterfactual queries:
+```bash
+moljigsaw assembly-probability vamp2 --pair SNAP25 Synaptophysin --library /path/to/PDT_codes_DEEPMIND.py --observe step1=SNCA
+moljigsaw assembly-probability vamp2 --pair SNAP25 Synaptophysin --library /path/to/PDT_codes_DEEPMIND.py --intervene step1=SNAP25
+moljigsaw assembly-probability vamp2 --pair SNAP25 Synaptophysin --library /path/to/PDT_codes_DEEPMIND.py --observe step1=SNCA --intervene step1=SNAP25 --counterfactual
+```
+Only use trusted Python code for the optional external library (it is executed).
+Its graphviz and NumPy dependencies may need to be installed separately.
+The original supplied library and its accompanying clinical files are not included.
+Causal counterfactuals depend on the assumed tree coupling, not biological evidence.
+
+The desktop GUI has a Probability tab: select a model, two partners, the policy,
+and optional relative weights. It computes the results or exports teaching
+materials. The CLI provides the optional reference-library queries.
+
+The export contains a screen-reader-friendly HTML/text worksheet, teacher
+answers, a compact first-event PDF (up to eight first events), full path CSVs
+(up to 20,000 expanded nodes), and printable STL Braille identifiers. These are
+independent event tokens, not a connected tactile board. The ordinary molecular
+pack command still supplies full keyed 3D pieces and 3MF plates where supported.
+For the VAMP2 example, see `examples/probability/`. The solver supports up to 18
+pieces and at most 12 changed weights for exact Shapley. It is an irreversible
+finite assembly model, not an equilibrium or kinetic simulator.
+
+### Tests
+
+Install the test extra, which includes a PDF text-extraction fallback for machines
+without Poppler:
+
+```bash
+python -m pip install ".[test,structure,gui]"
+python -m pytest -q
+MOLJ_PTREE_LIBRARY=/path/to/PDT_codes_DEEPMIND.py python -m pytest -q
+```
+
+### Evidence-informed probabilities (v1.2)
+
+The `evidence-probability` command is a separate Bayesian next-event mode. It
+estimates state-dependent transition probabilities from **classified next-event
+counts**, integrates independent sources measured under the same condition,
+shows source-only and combined predictions, and attributes the posterior shift
+to evidence sources (exact enumeration of source coalitions). It does not infer
+kinetics from a static structure or treat AlphaFold confidence as probability.
+
+```bash
+moljigsaw evidence-probability vamp2 examples/evidence/vamp2_measurements.csv \
+  --pair SNAP25 Synaptophysin --condition "Matched VAMP2 teaching assay" \
+  --out VAMP2_evidence
+```
+
+The example is explicitly simulated. A labels the next event without error;
+B supplies simulated labels from a calibrated time-resolved assay (accuracy
+0.85, shared symmetrically among wrong labels). The two sources deliberately
+disagree. They are **not actual experimental measurements of SNARE assembly**.
+
+CSV schema (all fields required):
+
+| Field | Meaning |
+|---|---|
+| source | Independent dataset/assay identifier; one per evidence source |
+| technique | Descriptive technique name |
+| condition | Matched experimental condition; selected explicitly |
+| state | Current partial complex; join exact piece names by `+` |
+| event | Name of legal next addition |
+| count | Nonnegative integer count of classified next events |
+| accuracy | Known probability that the observed label is the correct event; 1 for perfect classification; at least chance |
+| kind | simulated, observed (perfect labels) or calibrated (declared calibration) |
+| provenance | Dataset citation, acquisition description, calibration provenance, or explicit synthetic-data label |
+
+For each source/state include every legal event, even when count=0. Replicates
+must be independent, and conditions and outcome definitions comparable.
+Do not pool different conditions, replicate the same observations under
+different source labels, or pool synthetic and real observations. The program
+rejects incompatible legal events and requires a common source/state accuracy.
+The error model assumes each wrong label is equally probable (not a general
+confusion matrix); uncertainty in the calibration itself is not estimated.
+A snapshot population, affinity, concentration, cross-link, pLDDT or PAE is not
+a classified next-event count. To use indirect measurements, an external
+experiment-specific observation/kinetic model must first justify classified
+transitions and their calibration; do not convert scores by arbitrary
+normalisation. Raw structural evidence still informs the assembly graph.
+
+For independent events in a state, the symmetric Dirichlet prior (alpha=1 by
+default) is updated with a categorical likelihood. A calibrated observation
+has P(label i | p)=a*p_i+(1-a)/(K-1)*(1-p_i). Perfect-label observations give
+a Dirichlet posterior. The calibrated case is integrated by summing a finite
+Dirichlet mixture in floating arithmetic. Independent state-specific posterior
+means propagate through the exact acyclic assembly graph. Credible intervals
+are reproducible Monte Carlo estimates, conditional on model/calibration.
+With `--unmeasured fixed` (default), branches having no measurements in a
+source coalition retain uniform probabilities without uncertainty; choose
+`--unmeasured prior` to propagate prior uncertainty as well. Alter `--alpha`,
+`--draws`, `--seed` or the calibration values to assess sensitivity.
+
+A non-overlap flag highlights source-only outcome intervals where sources
+measure at least one of the same states; it is descriptive, not a significance
+test, and pooling is conditional on a common underlying mechanism. Disagreement
+may indicate preparation, sampling or calibration differences; the model has
+no between-study random effects. Shapley values (eight sources maximum) explain
+how each dataset changes each posterior predictive outcome relative to the
+prior, not causal molecular effects. Explicit calibrated mixture expansion is
+limited to 100,000 components, 256 reachable assembly states, and 10,000 draws.
+Large or dependent datasets require a richer inference model.
+
+The generated JSON includes all posterior-mean transitions for each source and
+the pooled model. Accessible HTML reports uncertainty and provenance; a PDF
+plots the selected outcome and Shapley contributions. With
+`--library /path/to/PDT_codes_DEEPMIND.py`, the optional external reference
+implementation checks the pooled posterior-mean tree's outcome arithmetic.
+The GUI Probability tab imports this CSV and displays estimates and source
+attributions. Enter the exact condition before importing.

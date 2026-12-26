@@ -1,0 +1,30 @@
+{
+  "model": "grb2",
+  "provenance": "Hypothetical teaching parameters",
+  "reference_parameters": {
+    "phosphorylation": 0.6,
+    "binding": 0.8
+  },
+  "alternative_parameters": {
+    "phosphorylation": 0,
+    "binding": 0.8
+  },
+  "reference": {
+    "Recruited": 0.48,
+    "Not recruited": 0.52
+  },
+  "alternative": {
+    "Recruited": 0.0,
+    "Not recruited": 1.0
+  },
+  "shapley": {
+    "phosphorylation": {
+      "Recruited": -0.48,
+      "Not recruited": 0.48
+    },
+    "binding": {
+      "Recruited": 0.0,
+      "Not recruited": 0.0
+    }
+  }
+}

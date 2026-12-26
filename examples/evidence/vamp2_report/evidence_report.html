@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><title>vamp2: evidence integration</title><style>body{font:18px system-ui;max-width:1000px;margin:2rem auto;padding:1rem}table{border-collapse:collapse}th,td{border:1px solid #999;padding:.5rem;text-align:left}caption{font-weight:bold}</style><h1>vamp2: evidence integration</h1>
+<p>Condition: Matched VAMP2 teaching assay; data: simulated. Prior alpha 1.0; unmeasured states: fixed.</p>
+<h2>Outcome probability (95% credible interval)</h2><table><thead><tr><th>Evidence</th><th>SNAP25 before Synaptophysin</th><th>Synaptophysin before SNAP25</th><th>Incomplete</th></tr></thead><tbody>
+<tr><th>Prior (no evidence)</th><td>50.0% (50.0–50.0%)</td><td>50.0% (50.0–50.0%)</td><td>0.0% (0.0–0.0%)</td></tr>
+<tr><th>A</th><td>69.4% (61.5–77.0%)</td><td>30.6% (23.0–38.5%)</td><td>0.0% (0.0–0.0%)</td></tr>
+<tr><th>B</th><td>26.1% (12.4–41.7%)</td><td>73.9% (58.3–87.6%)</td><td>0.0% (0.0–0.0%)</td></tr>
+<tr><th>Integrated</th><td>60.8% (52.9–68.4%)</td><td>39.2% (31.6–47.1%)</td><td>0.0% (0.0–0.0%)</td></tr>
+</tbody></table><h2>Source Shapley values (percentage points)</h2><ul>
+<li>A: SNAP25 before Synaptophysin: +27.09; Synaptophysin before SNAP25: -27.09; Incomplete: +0.00</li>
+<li>B: SNAP25 before Synaptophysin: -16.27; Synaptophysin before SNAP25: +16.27; Incomplete: +0.00</li>
+</ul><h2>Sources and calibration</h2><ul>
+<li>A: Single-molecule fluorescence; simulated; Synthetic classified next-event counts; not observations</li>
+<li>B: Time-resolved assay with calibrated event labels; simulated; Synthetic labels with assumed symmetric classification accuracy; not raw cryo-EM snapshots</li>
+</ul><h2>Measured states</h2><ul>
+<li>VAMP2: {&#x27;A&#x27;: {&#x27;SNAP25&#x27;: 60, &#x27;Synaptophysin&#x27;: 20, &#x27;SNCA&#x27;: 20}, &#x27;B&#x27;: {&#x27;SNAP25&#x27;: 8, &#x27;Synaptophysin&#x27;: 24, &#x27;SNCA&#x27;: 8}}; accuracy {&#x27;A&#x27;: 1.0, &#x27;B&#x27;: 0.85}</li>
+</ul><h2>Interpretation</h2><ul><li>Condition-matched independent classified next events; known symmetric classification accuracy.</li><li>Independent Dirichlet priors across states; no transition from a static structural measurement without calibration.</li><li>Source conflicts are descriptive; pooling assumes a shared underlying mechanism.</li><li>95% credible intervals are Monte Carlo conditional on declared calibration and model; no between-study heterogeneity model.</li><li>Shapley enumerates all source subsets and explains posterior predictive means, not causal effects.</li></ul>
+<p><strong>Review source disagreement:</strong> [{&#x27;source_a&#x27;: &#x27;A&#x27;, &#x27;source_b&#x27;: &#x27;B&#x27;, &#x27;outcome&#x27;: &#x27;SNAP25 before Synaptophysin&#x27;}, {&#x27;source_a&#x27;: &#x27;A&#x27;, &#x27;source_b&#x27;: &#x27;B&#x27;, &#x27;outcome&#x27;: &#x27;Synaptophysin before SNAP25&#x27;}]</p></html>

@@ -1,0 +1,7 @@
+source,technique,condition,state,event,count,accuracy,kind,provenance
+A,Single-molecule fluorescence,Matched VAMP2 teaching assay,VAMP2,SNAP25,60,1,simulated,Synthetic classified next-event counts; not observations
+A,Single-molecule fluorescence,Matched VAMP2 teaching assay,VAMP2,Synaptophysin,20,1,simulated,Synthetic classified next-event counts; not observations
+A,Single-molecule fluorescence,Matched VAMP2 teaching assay,VAMP2,SNCA,20,1,simulated,Synthetic classified next-event counts; not observations
+B,Time-resolved assay with calibrated event labels,Matched VAMP2 teaching assay,VAMP2,SNAP25,8,0.85,simulated,Synthetic labels with assumed symmetric classification accuracy; not raw cryo-EM snapshots
+B,Time-resolved assay with calibrated event labels,Matched VAMP2 teaching assay,VAMP2,Synaptophysin,24,0.85,simulated,Synthetic labels with assumed symmetric classification accuracy; not raw cryo-EM snapshots
+B,Time-resolved assay with calibrated event labels,Matched VAMP2 teaching assay,VAMP2,SNCA,8,0.85,simulated,Synthetic labels with assumed symmetric classification accuracy; not raw cryo-EM snapshots

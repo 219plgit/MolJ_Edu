@@ -1,0 +1,15 @@
+a: misfolding
+b: recognition
+c: refolding
+d: degradation
+e: Refolded
+f: Degraded
+g: Aggregated
+h: Native
+Hypothetical teaching probabilities. Arrange event tiles in a tree; use duplicate tiles for repeated events.
+Reference parameters:
+misfolding: 0.3
+recognition: 0.8
+refolding: 0.75
+degradation: 0.8
+Predict outcomes before consulting the teacher key.

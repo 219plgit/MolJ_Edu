@@ -1,0 +1,28 @@
+{
+  "reference": {
+    "SNAP25 before Synaptophysin": "1/2",
+    "Synaptophysin before SNAP25": "1/2",
+    "Incomplete": "0"
+  },
+  "alternative": {
+    "SNAP25 before Synaptophysin": "4/5",
+    "Synaptophysin before SNAP25": "1/5",
+    "Incomplete": "0"
+  },
+  "shapley": {
+    "SNAP25": {
+      "SNAP25 before Synaptophysin": "3/20",
+      "Synaptophysin before SNAP25": "-3/20",
+      "Incomplete": "0"
+    },
+    "Synaptophysin": {
+      "SNAP25 before Synaptophysin": "3/20",
+      "Synaptophysin before SNAP25": "-3/20",
+      "Incomplete": "0"
+    }
+  },
+  "changes": {
+    "SNAP25": "2",
+    "Synaptophysin": "1/2"
+  }
+}

@@ -11,7 +11,7 @@
   "SmG"
  ],
  "background": "U1 snRNP recognises the 5' splice site. Seven Sm proteins close a ring around the Sm site of the RNA, in the order D1-D2-F-E-G-D3-B; U1-70K binds stem-loop I, U1-A stem-loop II, and U1-C is held through U1-70K and the Sm core. A fold of the RNA is a piece of its own: a protein that reads a stem-loop binds only after the stem is closed.",
- "source": "teaching model; PDB 4PJO",
+ "source": "teaching model; engineered minimal U1 snRNP (PDB 4PJO) and U1-70K/U1-A RNA-binding subcomplexes (PDB 4PKD)",
  "left_out": [
   "no rates, amounts or affinities: the model says what can exist and in which order pieces can be added, not how fast or how often",
   "a piece, once added, does not leave",

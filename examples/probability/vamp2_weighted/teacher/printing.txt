@@ -1,0 +1,1 @@
+Print STL tokens flat, in mm (30 x 24). Letters are raised uncontracted Braille identifiers; duplicate tokens to trace alternative branches. These are separate tokens, not a connected tactile board. Verify dimensions and legibility with target users before use. The HTML and text answer keys contain the same branch data as the diagram.

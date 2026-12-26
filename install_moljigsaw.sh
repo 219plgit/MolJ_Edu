@@ -1,20 +1,33 @@
 #!/usr/bin/env bash
+# Install the Molecular Jigsaw Education v1.2 complete conservation and evidence-integration package.
 set -euo pipefail
-ARCHIVE="${1:-$HOME/Downloads/MolJ_Edu_v1.2.zip}"
-DEST="${2:-$HOME/Downloads/MolJ_v12}"
-[[ -f "$ARCHIVE" ]] || { echo "Archive not found: $ARCHIVE" >&2; exit 1; }
+ARCHIVE="${1:-MolJ_Edu_v1.2.zip}"
+if [[ ! -f "$ARCHIVE" ]]; then
+    echo "Archive not found: $ARCHIVE"
+    echo "Usage: bash install_moljigsaw.sh /path/to/MolJ_Edu_v1.2.zip"
+    exit 1
+fi
+ARCHIVE="$(cd "$(dirname "$ARCHIVE")" && pwd)/$(basename "$ARCHIVE")"
+DEST="${MOLJ_INSTALL_DIR:-$HOME/Molecular_Jigsaw_v1.2}"
+if [[ -e "$DEST" ]]; then
+    echo "Destination already exists: $DEST"
+    echo "Choose a new one with MOLJ_INSTALL_DIR=/path/to/new_directory."
+    exit 1
+fi
 mkdir -p "$DEST"
-DEST="$(cd "$DEST" && pwd)"
-[[ ! -e "$DEST/Molecular_Jigsaw" ]] || { echo 'Choose a new destination; existing installation will not be overwritten.' >&2; exit 1; }
 unzip -q "$ARCHIVE" -d "$DEST"
 cd "$DEST/Molecular_Jigsaw"
-python3 -m venv .venv
-source .venv/bin/activate
+PYTHON="${MOLJ_PYTHON:-python3}"
+"$PYTHON" -m venv .venv
+. .venv/bin/activate
 python -m pip install --upgrade pip
-python -m pip install -e '.[structure,test,gui]'
+python -m pip install -e ".[gui,structure,test]"
 python -m pytest -q
-moljigsaw list
-moljigsaw pack haemoglobin "$DEST/haemoglobin_pack" --accessible --solid
-moljigsaw probability quality_control --out "$DEST/probability_pack"
-echo "Materials saved in $DEST"
-if [[ "${MOLJ_NO_GUI:-0}" != 1 ]]; then moljigsaw-gui; fi
+moljigsaw --version
+moljigsaw assembly-probability vamp2 --pair SNAP25 Synaptophysin --out "$DEST/VAMP2_probability"
+moljigsaw evidence-probability vamp2 examples/evidence/vamp2_measurements.csv --pair SNAP25 Synaptophysin --condition "Matched VAMP2 teaching assay" --out "$DEST/VAMP2_evidence"
+moljigsaw conservation haemoglobin "$DEST/Haemoglobin_conservation"
+echo "Installed at: $DEST/Molecular_Jigsaw"
+echo "Demo outputs: $DEST/VAMP2_probability and $DEST/VAMP2_evidence; $DEST/Haemoglobin_conservation"
+if [[ "${MOLJ_NO_GUI:-0}" == 1 ]]; then exit 0; fi
+exec moljigsaw-gui

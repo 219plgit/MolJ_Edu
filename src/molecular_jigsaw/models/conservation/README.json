@@ -1,0 +1,6 @@
+{
+  "sequences": "RCSB PDB deposited polymer entity sequences, accessed 26 December 2026. Entity 1 alpha (chains A,C); entity 2 beta (chains B,D). https://www.rcsb.org/fasta/entry/2HHB/display ; https://www.rcsb.org/fasta/entry/1GCV/display ; https://www.rcsb.org/fasta/entry/2QSP/display",
+  "contacts": "Transcribed from the existing manuscript supplementary haemoglobin interface-size table, PCJ atom-pair counts within 5 angstroms. The two equivalent copies are assigned to alpha1-beta1/alpha2-beta2 and alpha1-beta2/alpha2-beta1 according to table order; their individual chain labels are schematic, not independently reassigned from coordinates. Zero means no interface recorded by the original extraction, not experimentally disproven binding.",
+  "conditions": "2HHB and 1GCV are deoxy structures; 2QSP is bovine hemoglobin at pH 5.7, not a condition-matched comparison. The shark CO state 1GCW is discussed separately in the supplementary material.",
+  "limitations": "Three selected entries, not a phylogenetically corrected conservation estimate. Sequence identity to the human reference is across the full aligned chain, not interface residues. Contact presence in deposited structures is not a binding affinity or proof of conserved assembly order."
+}

@@ -1,0 +1,31 @@
+{
+  "model": "vamp2",
+  "nucleus": "VAMP2",
+  "pair": [
+    "SNAP25",
+    "Synaptophysin"
+  ],
+  "policy": "next",
+  "provenance": "Illustrative transition weights; not measured kinetics",
+  "complete_orders": 252,
+  "reachable_states": 40,
+  "first_event": {
+    "SNAP25": "1/3",
+    "Synaptophysin": "1/3",
+    "SNCA": "1/3"
+  },
+  "weights": {
+    "SNAP25": "1",
+    "Syntaxin-1A": "1",
+    "Munc18-1": "1",
+    "Complexin": "1",
+    "Syt-1": "1",
+    "Synaptophysin": "1",
+    "SNCA": "1"
+  },
+  "outcomes": {
+    "SNAP25 before Synaptophysin": "1/2",
+    "Synaptophysin before SNAP25": "1/2",
+    "Incomplete": "0"
+  }
+}

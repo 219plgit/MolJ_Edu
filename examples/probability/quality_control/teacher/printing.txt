@@ -1,0 +1,1 @@
+STL units mm. Print flat, 30 x 24 mm tiles, raised uncontracted Braille letter identifiers. Duplicate as needed. Use the text key for meanings. Check dot dimensions, adhesion and tactile legibility with an accessibility specialist before classroom use. These are event tokens, not a connected tactile tree.

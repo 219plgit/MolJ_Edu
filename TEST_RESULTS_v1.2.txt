@@ -1,0 +1,20 @@
+Python 3.12, Linux; 26 December 2026.
+MOLJ_PTREE_LIBRARY set to the supplied PDT_codes_DEEPMIND.py.
+89 passed (one third-party pytest deprecation warning).
+Includes exact path enumeration, both reference probability measures, first-event observation/intervention/counterfactual checks, incomplete outcomes, export and Shapley conservation.
+Real molecular kinetics and user accessibility are not validated by these tests.
+Additional checks: Qt Probability tab executed the VAMP2 command offscreen and displayed 50.00% for each complete-order outcome; a targeted simulated no-Poppler test passed using pypdf. Python wheel build succeeded. The installation script was syntax checked; native macOS GUI execution and actual tactile printing were not tested.
+
+Evidence-integration extension (paper v43; Python 3.12, Linux):
+96 passed, 1 third-party pytest deprecation warning, with MOLJ_PTREE_LIBRARY set to the supplied PDT_codes_DEEPMIND.py.
+New checks: Dirichlet updates, calibrated likelihood against independent numerical integration, legal events and input validation, uncertainty reproducibility, source Shapley conservation, synthetic VAMP2 outcomes, and Genewein comparison.
+Qt Probability tab executed the evidence analysis offscreen and displayed the source-only and integrated estimates and disagreement flag.
+The example data are simulated. No claim is made of validation against empirical molecular kinetics or of accessibility validation with target users. The installer is syntax-checked, not run natively on macOS.
+
+Reference and release audit (manuscript v51; 26 December 2026; Python 3.12, Linux)
+- 100 passed, including the original supplied Genewein-derived probability-tree reference adapter and the new structural-provenance regression test.
+- All 22 catalogue models and three hypothesis sets reproduced their stored reference answers.
+- Wheel build and clean target installation succeeded; the installed package reported 1.2.0 and generated haemoglobin conservation and VAMP2 probability outputs.
+- Qt 6.12.1 offscreen smoke test: complete-order VAMP2 probabilities 5/6 and 1/6 displayed correctly; evidence comparison displayed integrated estimates, source Shapley and the disagreement flag.
+- Installer shell syntax checked. Native macOS GUI execution, physical printing and accessibility with target learners remain untested.
+- PDB 4PJO and 4PKD provenance corrected; no numerical model changes.

@@ -1,0 +1,2341 @@
+{
+  "model": "vamp2",
+  "condition": "Matched VAMP2 teaching assay",
+  "pair": [
+    "SNAP25",
+    "Synaptophysin"
+  ],
+  "complete_orders": 252,
+  "reachable_states": 40,
+  "data_kind": "simulated",
+  "sources": {
+    "A": {
+      "technique": "Single-molecule fluorescence",
+      "kind": "simulated",
+      "provenance": "Synthetic classified next-event counts; not observations"
+    },
+    "B": {
+      "technique": "Time-resolved assay with calibrated event labels",
+      "kind": "simulated",
+      "provenance": "Synthetic labels with assumed symmetric classification accuracy; not raw cryo-EM snapshots"
+    }
+  },
+  "prior_alpha": 1.0,
+  "unmeasured_policy": "fixed",
+  "draws": 1500,
+  "seed": 17,
+  "reference": {
+    "outcomes": {
+      "SNAP25 before Synaptophysin": 0.5,
+      "Synaptophysin before SNAP25": 0.5,
+      "Incomplete": 0.0
+    },
+    "credible_95": {
+      "SNAP25 before Synaptophysin": [
+        0.5,
+        0.5
+      ],
+      "Synaptophysin before SNAP25": [
+        0.5,
+        0.5
+      ],
+      "Incomplete": [
+        0.0,
+        0.0
+      ]
+    },
+    "first_event": {
+      "SNAP25": 0.3333333333333333,
+      "Synaptophysin": 0.3333333333333333,
+      "SNCA": 0.3333333333333333
+    },
+    "first_event_credible_95": {
+      "SNAP25": [
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "Synaptophysin": [
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "SNCA": [
+        0.3333333333333333,
+        0.3333333333333333
+      ]
+    },
+    "transitions": [
+      {
+        "state": [
+          "VAMP2"
+        ],
+        "next_event": {
+          "SNAP25": 0.3333333333333333,
+          "Synaptophysin": 0.3333333333333333,
+          "SNCA": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25"
+        ],
+        "next_event": {
+          "Syntaxin-1A": 0.3333333333333333,
+          "Synaptophysin": 0.3333333333333333,
+          "SNCA": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A"
+        ],
+        "next_event": {
+          "Munc18-1": 0.2,
+          "Complexin": 0.2,
+          "Syt-1": 0.2,
+          "Synaptophysin": 0.2,
+          "SNCA": 0.2
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1"
+        ],
+        "next_event": {
+          "Complexin": 0.25,
+          "Syt-1": 0.25,
+          "Synaptophysin": 0.25,
+          "SNCA": 0.25
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Complexin"
+        ],
+        "next_event": {
+          "Munc18-1": 0.25,
+          "Syt-1": 0.25,
+          "Synaptophysin": 0.25,
+          "SNCA": 0.25
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Complexin"
+        ],
+        "next_event": {
+          "Syt-1": 0.3333333333333333,
+          "Synaptophysin": 0.3333333333333333,
+          "SNCA": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Syt-1"
+        ],
+        "next_event": {
+          "Munc18-1": 0.25,
+          "Complexin": 0.25,
+          "Synaptophysin": 0.25,
+          "SNCA": 0.25
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Syt-1"
+        ],
+        "next_event": {
+          "Complexin": 0.3333333333333333,
+          "Synaptophysin": 0.3333333333333333,
+          "SNCA": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Complexin",
+          "Syt-1"
+        ],
+        "next_event": {
+          "Munc18-1": 0.3333333333333333,
+          "Synaptophysin": 0.3333333333333333,
+          "SNCA": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Complexin",
+          "Syt-1"
+        ],
+        "next_event": {
+          "Synaptophysin": 0.5,
+          "SNCA": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "SNAP25": 0.5,
+          "SNCA": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "Syntaxin-1A": 0.5,
+          "SNCA": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "Munc18-1": 0.25,
+          "Complexin": 0.25,
+          "Syt-1": 0.25,
+          "SNCA": 0.25
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "Complexin": 0.3333333333333333,
+          "Syt-1": 0.3333333333333333,
+          "SNCA": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Complexin",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "Munc18-1": 0.3333333333333333,
+          "Syt-1": 0.3333333333333333,
+          "SNCA": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Complexin",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "Syt-1": 0.5,
+          "SNCA": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Syt-1",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "Munc18-1": 0.3333333333333333,
+          "Complexin": 0.3333333333333333,
+          "SNCA": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Syt-1",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "Complexin": 0.5,
+          "SNCA": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Complexin",
+          "Syt-1",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "Munc18-1": 0.5,
+          "SNCA": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Complexin",
+          "Syt-1",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "SNCA": 1.0
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNCA"
+        ],
+        "next_event": {
+          "SNAP25": 0.5,
+          "Synaptophysin": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "SNCA"
+        ],
+        "next_event": {
+          "Syntaxin-1A": 0.5,
+          "Synaptophysin": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "SNCA"
+        ],
+        "next_event": {
+          "Munc18-1": 0.25,
+          "Complexin": 0.25,
+          "Syt-1": 0.25,
+          "Synaptophysin": 0.25
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "SNCA"
+        ],
+        "next_event": {
+          "Complexin": 0.3333333333333333,
+          "Syt-1": 0.3333333333333333,
+          "Synaptophysin": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Complexin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Munc18-1": 0.3333333333333333,
+          "Syt-1": 0.3333333333333333,
+          "Synaptophysin": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Complexin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Syt-1": 0.5,
+          "Synaptophysin": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Syt-1",
+          "SNCA"
+        ],
+        "next_event": {
+          "Munc18-1": 0.3333333333333333,
+          "Complexin": 0.3333333333333333,
+          "Synaptophysin": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Syt-1",
+          "SNCA"
+        ],
+        "next_event": {
+          "Complexin": 0.5,
+          "Synaptophysin": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Complexin",
+          "Syt-1",
+          "SNCA"
+        ],
+        "next_event": {
+          "Munc18-1": 0.5,
+          "Synaptophysin": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Complexin",
+          "Syt-1",
+          "SNCA"
+        ],
+        "next_event": {
+          "Synaptophysin": 1.0
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "Synaptophysin",
+          "SNCA"
+        ],
+        "next_event": {
+          "SNAP25": 1.0
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Synaptophysin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Syntaxin-1A": 1.0
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Synaptophysin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Munc18-1": 0.3333333333333333,
+          "Complexin": 0.3333333333333333,
+          "Syt-1": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Synaptophysin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Complexin": 0.5,
+          "Syt-1": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Complexin",
+          "Synaptophysin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Munc18-1": 0.5,
+          "Syt-1": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Complexin",
+          "Synaptophysin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Syt-1": 1.0
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Syt-1",
+          "Synaptophysin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Munc18-1": 0.5,
+          "Complexin": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Syt-1",
+          "Synaptophysin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Complexin": 1.0
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Complexin",
+          "Syt-1",
+          "Synaptophysin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Munc18-1": 1.0
+        }
+      }
+    ]
+  },
+  "source_only": {
+    "A": {
+      "outcomes": {
+        "SNAP25 before Synaptophysin": 0.6941747572815533,
+        "Synaptophysin before SNAP25": 0.3058252427184466,
+        "Incomplete": 0.0
+      },
+      "credible_95": {
+        "SNAP25 before Synaptophysin": [
+          0.6148804244569885,
+          0.7703085934709786
+        ],
+        "Synaptophysin before SNAP25": [
+          0.22969140652902148,
+          0.38511957554301146
+        ],
+        "Incomplete": [
+          0.0,
+          0.0
+        ]
+      },
+      "first_event": {
+        "SNAP25": 0.5922330097087378,
+        "Synaptophysin": 0.20388349514563106,
+        "SNCA": 0.20388349514563106
+      },
+      "first_event_credible_95": {
+        "SNAP25": [
+          0.49769051795263675,
+          0.6829650733990145
+        ],
+        "Synaptophysin": [
+          0.13070762481961,
+          0.2886289330033275
+        ],
+        "SNCA": [
+          0.13675737161461052,
+          0.2914653222459083
+        ]
+      },
+      "transitions": [
+        {
+          "state": [
+            "VAMP2"
+          ],
+          "next_event": {
+            "SNAP25": 0.5922330097087378,
+            "Synaptophysin": 0.20388349514563106,
+            "SNCA": 0.20388349514563106
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25"
+          ],
+          "next_event": {
+            "Syntaxin-1A": 0.3333333333333333,
+            "Synaptophysin": 0.3333333333333333,
+            "SNCA": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A"
+          ],
+          "next_event": {
+            "Munc18-1": 0.2,
+            "Complexin": 0.2,
+            "Syt-1": 0.2,
+            "Synaptophysin": 0.2,
+            "SNCA": 0.2
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1"
+          ],
+          "next_event": {
+            "Complexin": 0.25,
+            "Syt-1": 0.25,
+            "Synaptophysin": 0.25,
+            "SNCA": 0.25
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Complexin"
+          ],
+          "next_event": {
+            "Munc18-1": 0.25,
+            "Syt-1": 0.25,
+            "Synaptophysin": 0.25,
+            "SNCA": 0.25
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Complexin"
+          ],
+          "next_event": {
+            "Syt-1": 0.3333333333333333,
+            "Synaptophysin": 0.3333333333333333,
+            "SNCA": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Syt-1"
+          ],
+          "next_event": {
+            "Munc18-1": 0.25,
+            "Complexin": 0.25,
+            "Synaptophysin": 0.25,
+            "SNCA": 0.25
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Syt-1"
+          ],
+          "next_event": {
+            "Complexin": 0.3333333333333333,
+            "Synaptophysin": 0.3333333333333333,
+            "SNCA": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Complexin",
+            "Syt-1"
+          ],
+          "next_event": {
+            "Munc18-1": 0.3333333333333333,
+            "Synaptophysin": 0.3333333333333333,
+            "SNCA": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Complexin",
+            "Syt-1"
+          ],
+          "next_event": {
+            "Synaptophysin": 0.5,
+            "SNCA": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "SNAP25": 0.5,
+            "SNCA": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "Syntaxin-1A": 0.5,
+            "SNCA": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "Munc18-1": 0.25,
+            "Complexin": 0.25,
+            "Syt-1": 0.25,
+            "SNCA": 0.25
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "Complexin": 0.3333333333333333,
+            "Syt-1": 0.3333333333333333,
+            "SNCA": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Complexin",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "Munc18-1": 0.3333333333333333,
+            "Syt-1": 0.3333333333333333,
+            "SNCA": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Complexin",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "Syt-1": 0.5,
+            "SNCA": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Syt-1",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "Munc18-1": 0.3333333333333333,
+            "Complexin": 0.3333333333333333,
+            "SNCA": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Syt-1",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "Complexin": 0.5,
+            "SNCA": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Complexin",
+            "Syt-1",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "Munc18-1": 0.5,
+            "SNCA": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Complexin",
+            "Syt-1",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "SNCA": 1.0
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNCA"
+          ],
+          "next_event": {
+            "SNAP25": 0.5,
+            "Synaptophysin": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "SNCA"
+          ],
+          "next_event": {
+            "Syntaxin-1A": 0.5,
+            "Synaptophysin": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "SNCA"
+          ],
+          "next_event": {
+            "Munc18-1": 0.25,
+            "Complexin": 0.25,
+            "Syt-1": 0.25,
+            "Synaptophysin": 0.25
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "SNCA"
+          ],
+          "next_event": {
+            "Complexin": 0.3333333333333333,
+            "Syt-1": 0.3333333333333333,
+            "Synaptophysin": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Complexin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Munc18-1": 0.3333333333333333,
+            "Syt-1": 0.3333333333333333,
+            "Synaptophysin": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Complexin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Syt-1": 0.5,
+            "Synaptophysin": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Syt-1",
+            "SNCA"
+          ],
+          "next_event": {
+            "Munc18-1": 0.3333333333333333,
+            "Complexin": 0.3333333333333333,
+            "Synaptophysin": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Syt-1",
+            "SNCA"
+          ],
+          "next_event": {
+            "Complexin": 0.5,
+            "Synaptophysin": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Complexin",
+            "Syt-1",
+            "SNCA"
+          ],
+          "next_event": {
+            "Munc18-1": 0.5,
+            "Synaptophysin": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Complexin",
+            "Syt-1",
+            "SNCA"
+          ],
+          "next_event": {
+            "Synaptophysin": 1.0
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "Synaptophysin",
+            "SNCA"
+          ],
+          "next_event": {
+            "SNAP25": 1.0
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Synaptophysin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Syntaxin-1A": 1.0
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Synaptophysin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Munc18-1": 0.3333333333333333,
+            "Complexin": 0.3333333333333333,
+            "Syt-1": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Synaptophysin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Complexin": 0.5,
+            "Syt-1": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Complexin",
+            "Synaptophysin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Munc18-1": 0.5,
+            "Syt-1": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Complexin",
+            "Synaptophysin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Syt-1": 1.0
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Syt-1",
+            "Synaptophysin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Munc18-1": 0.5,
+            "Complexin": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Syt-1",
+            "Synaptophysin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Complexin": 1.0
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Complexin",
+            "Syt-1",
+            "Synaptophysin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Munc18-1": 1.0
+          }
+        }
+      ]
+    },
+    "B": {
+      "outcomes": {
+        "SNAP25 before Synaptophysin": 0.26064808221448177,
+        "Synaptophysin before SNAP25": 0.7393519177855182,
+        "Incomplete": 0.0
+      },
+      "credible_95": {
+        "SNAP25 before Synaptophysin": [
+          0.12403985726304549,
+          0.4165339983160181
+        ],
+        "Synaptophysin before SNAP25": [
+          0.5834660016839818,
+          0.8759601427369546
+        ],
+        "Incomplete": [
+          0.0,
+          0.0
+        ]
+      },
+      "first_event": {
+        "SNAP25": 0.17376538814298786,
+        "Synaptophysin": 0.6524692237140243,
+        "SNCA": 0.17376538814298786
+      },
+      "first_event_credible_95": {
+        "SNAP25": [
+          0.048385467808049185,
+          0.3390337986370927
+        ],
+        "Synaptophysin": [
+          0.46263227849064925,
+          0.8327124718880934
+        ],
+        "SNCA": [
+          0.03645805849660254,
+          0.3471378490543684
+        ]
+      },
+      "transitions": [
+        {
+          "state": [
+            "VAMP2"
+          ],
+          "next_event": {
+            "SNAP25": 0.17376538814298786,
+            "Synaptophysin": 0.6524692237140243,
+            "SNCA": 0.17376538814298786
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25"
+          ],
+          "next_event": {
+            "Syntaxin-1A": 0.3333333333333333,
+            "Synaptophysin": 0.3333333333333333,
+            "SNCA": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A"
+          ],
+          "next_event": {
+            "Munc18-1": 0.2,
+            "Complexin": 0.2,
+            "Syt-1": 0.2,
+            "Synaptophysin": 0.2,
+            "SNCA": 0.2
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1"
+          ],
+          "next_event": {
+            "Complexin": 0.25,
+            "Syt-1": 0.25,
+            "Synaptophysin": 0.25,
+            "SNCA": 0.25
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Complexin"
+          ],
+          "next_event": {
+            "Munc18-1": 0.25,
+            "Syt-1": 0.25,
+            "Synaptophysin": 0.25,
+            "SNCA": 0.25
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Complexin"
+          ],
+          "next_event": {
+            "Syt-1": 0.3333333333333333,
+            "Synaptophysin": 0.3333333333333333,
+            "SNCA": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Syt-1"
+          ],
+          "next_event": {
+            "Munc18-1": 0.25,
+            "Complexin": 0.25,
+            "Synaptophysin": 0.25,
+            "SNCA": 0.25
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Syt-1"
+          ],
+          "next_event": {
+            "Complexin": 0.3333333333333333,
+            "Synaptophysin": 0.3333333333333333,
+            "SNCA": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Complexin",
+            "Syt-1"
+          ],
+          "next_event": {
+            "Munc18-1": 0.3333333333333333,
+            "Synaptophysin": 0.3333333333333333,
+            "SNCA": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Complexin",
+            "Syt-1"
+          ],
+          "next_event": {
+            "Synaptophysin": 0.5,
+            "SNCA": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "SNAP25": 0.5,
+            "SNCA": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "Syntaxin-1A": 0.5,
+            "SNCA": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "Munc18-1": 0.25,
+            "Complexin": 0.25,
+            "Syt-1": 0.25,
+            "SNCA": 0.25
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "Complexin": 0.3333333333333333,
+            "Syt-1": 0.3333333333333333,
+            "SNCA": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Complexin",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "Munc18-1": 0.3333333333333333,
+            "Syt-1": 0.3333333333333333,
+            "SNCA": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Complexin",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "Syt-1": 0.5,
+            "SNCA": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Syt-1",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "Munc18-1": 0.3333333333333333,
+            "Complexin": 0.3333333333333333,
+            "SNCA": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Syt-1",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "Complexin": 0.5,
+            "SNCA": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Complexin",
+            "Syt-1",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "Munc18-1": 0.5,
+            "SNCA": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Complexin",
+            "Syt-1",
+            "Synaptophysin"
+          ],
+          "next_event": {
+            "SNCA": 1.0
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNCA"
+          ],
+          "next_event": {
+            "SNAP25": 0.5,
+            "Synaptophysin": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "SNCA"
+          ],
+          "next_event": {
+            "Syntaxin-1A": 0.5,
+            "Synaptophysin": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "SNCA"
+          ],
+          "next_event": {
+            "Munc18-1": 0.25,
+            "Complexin": 0.25,
+            "Syt-1": 0.25,
+            "Synaptophysin": 0.25
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "SNCA"
+          ],
+          "next_event": {
+            "Complexin": 0.3333333333333333,
+            "Syt-1": 0.3333333333333333,
+            "Synaptophysin": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Complexin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Munc18-1": 0.3333333333333333,
+            "Syt-1": 0.3333333333333333,
+            "Synaptophysin": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Complexin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Syt-1": 0.5,
+            "Synaptophysin": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Syt-1",
+            "SNCA"
+          ],
+          "next_event": {
+            "Munc18-1": 0.3333333333333333,
+            "Complexin": 0.3333333333333333,
+            "Synaptophysin": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Syt-1",
+            "SNCA"
+          ],
+          "next_event": {
+            "Complexin": 0.5,
+            "Synaptophysin": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Complexin",
+            "Syt-1",
+            "SNCA"
+          ],
+          "next_event": {
+            "Munc18-1": 0.5,
+            "Synaptophysin": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Complexin",
+            "Syt-1",
+            "SNCA"
+          ],
+          "next_event": {
+            "Synaptophysin": 1.0
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "Synaptophysin",
+            "SNCA"
+          ],
+          "next_event": {
+            "SNAP25": 1.0
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Synaptophysin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Syntaxin-1A": 1.0
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Synaptophysin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Munc18-1": 0.3333333333333333,
+            "Complexin": 0.3333333333333333,
+            "Syt-1": 0.3333333333333333
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Synaptophysin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Complexin": 0.5,
+            "Syt-1": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Complexin",
+            "Synaptophysin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Munc18-1": 0.5,
+            "Syt-1": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Complexin",
+            "Synaptophysin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Syt-1": 1.0
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Syt-1",
+            "Synaptophysin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Munc18-1": 0.5,
+            "Complexin": 0.5
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Munc18-1",
+            "Syt-1",
+            "Synaptophysin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Complexin": 1.0
+          }
+        },
+        {
+          "state": [
+            "VAMP2",
+            "SNAP25",
+            "Syntaxin-1A",
+            "Complexin",
+            "Syt-1",
+            "Synaptophysin",
+            "SNCA"
+          ],
+          "next_event": {
+            "Munc18-1": 1.0
+          }
+        }
+      ]
+    }
+  },
+  "pooled": {
+    "outcomes": {
+      "SNAP25 before Synaptophysin": 0.6082021361473036,
+      "Synaptophysin before SNAP25": 0.3917978638526963,
+      "Incomplete": 0.0
+    },
+    "credible_95": {
+      "SNAP25 before Synaptophysin": [
+        0.5292964505018536,
+        0.6844577257276436
+      ],
+      "Synaptophysin before SNAP25": [
+        0.31554227427235637,
+        0.4707035494981463
+      ],
+      "Incomplete": [
+        0.0,
+        0.0
+      ]
+    },
+    "first_event": {
+      "SNAP25": 0.5092233725690989,
+      "Synaptophysin": 0.29281910027449165,
+      "SNCA": 0.1979575271564094
+    },
+    "first_event_credible_95": {
+      "SNAP25": [
+        0.4188064537441901,
+        0.5947351232443816
+      ],
+      "Synaptophysin": [
+        0.21460117100420678,
+        0.3769583189739304
+      ],
+      "SNCA": [
+        0.13626526674953493,
+        0.27723734882459794
+      ]
+    },
+    "transitions": [
+      {
+        "state": [
+          "VAMP2"
+        ],
+        "next_event": {
+          "SNAP25": 0.5092233725690989,
+          "Synaptophysin": 0.29281910027449165,
+          "SNCA": 0.1979575271564094
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25"
+        ],
+        "next_event": {
+          "Syntaxin-1A": 0.3333333333333333,
+          "Synaptophysin": 0.3333333333333333,
+          "SNCA": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A"
+        ],
+        "next_event": {
+          "Munc18-1": 0.2,
+          "Complexin": 0.2,
+          "Syt-1": 0.2,
+          "Synaptophysin": 0.2,
+          "SNCA": 0.2
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1"
+        ],
+        "next_event": {
+          "Complexin": 0.25,
+          "Syt-1": 0.25,
+          "Synaptophysin": 0.25,
+          "SNCA": 0.25
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Complexin"
+        ],
+        "next_event": {
+          "Munc18-1": 0.25,
+          "Syt-1": 0.25,
+          "Synaptophysin": 0.25,
+          "SNCA": 0.25
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Complexin"
+        ],
+        "next_event": {
+          "Syt-1": 0.3333333333333333,
+          "Synaptophysin": 0.3333333333333333,
+          "SNCA": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Syt-1"
+        ],
+        "next_event": {
+          "Munc18-1": 0.25,
+          "Complexin": 0.25,
+          "Synaptophysin": 0.25,
+          "SNCA": 0.25
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Syt-1"
+        ],
+        "next_event": {
+          "Complexin": 0.3333333333333333,
+          "Synaptophysin": 0.3333333333333333,
+          "SNCA": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Complexin",
+          "Syt-1"
+        ],
+        "next_event": {
+          "Munc18-1": 0.3333333333333333,
+          "Synaptophysin": 0.3333333333333333,
+          "SNCA": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Complexin",
+          "Syt-1"
+        ],
+        "next_event": {
+          "Synaptophysin": 0.5,
+          "SNCA": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "SNAP25": 0.5,
+          "SNCA": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "Syntaxin-1A": 0.5,
+          "SNCA": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "Munc18-1": 0.25,
+          "Complexin": 0.25,
+          "Syt-1": 0.25,
+          "SNCA": 0.25
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "Complexin": 0.3333333333333333,
+          "Syt-1": 0.3333333333333333,
+          "SNCA": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Complexin",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "Munc18-1": 0.3333333333333333,
+          "Syt-1": 0.3333333333333333,
+          "SNCA": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Complexin",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "Syt-1": 0.5,
+          "SNCA": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Syt-1",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "Munc18-1": 0.3333333333333333,
+          "Complexin": 0.3333333333333333,
+          "SNCA": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Syt-1",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "Complexin": 0.5,
+          "SNCA": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Complexin",
+          "Syt-1",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "Munc18-1": 0.5,
+          "SNCA": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Complexin",
+          "Syt-1",
+          "Synaptophysin"
+        ],
+        "next_event": {
+          "SNCA": 1.0
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNCA"
+        ],
+        "next_event": {
+          "SNAP25": 0.5,
+          "Synaptophysin": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "SNCA"
+        ],
+        "next_event": {
+          "Syntaxin-1A": 0.5,
+          "Synaptophysin": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "SNCA"
+        ],
+        "next_event": {
+          "Munc18-1": 0.25,
+          "Complexin": 0.25,
+          "Syt-1": 0.25,
+          "Synaptophysin": 0.25
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "SNCA"
+        ],
+        "next_event": {
+          "Complexin": 0.3333333333333333,
+          "Syt-1": 0.3333333333333333,
+          "Synaptophysin": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Complexin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Munc18-1": 0.3333333333333333,
+          "Syt-1": 0.3333333333333333,
+          "Synaptophysin": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Complexin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Syt-1": 0.5,
+          "Synaptophysin": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Syt-1",
+          "SNCA"
+        ],
+        "next_event": {
+          "Munc18-1": 0.3333333333333333,
+          "Complexin": 0.3333333333333333,
+          "Synaptophysin": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Syt-1",
+          "SNCA"
+        ],
+        "next_event": {
+          "Complexin": 0.5,
+          "Synaptophysin": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Complexin",
+          "Syt-1",
+          "SNCA"
+        ],
+        "next_event": {
+          "Munc18-1": 0.5,
+          "Synaptophysin": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Complexin",
+          "Syt-1",
+          "SNCA"
+        ],
+        "next_event": {
+          "Synaptophysin": 1.0
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "Synaptophysin",
+          "SNCA"
+        ],
+        "next_event": {
+          "SNAP25": 1.0
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Synaptophysin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Syntaxin-1A": 1.0
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Synaptophysin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Munc18-1": 0.3333333333333333,
+          "Complexin": 0.3333333333333333,
+          "Syt-1": 0.3333333333333333
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Synaptophysin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Complexin": 0.5,
+          "Syt-1": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Complexin",
+          "Synaptophysin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Munc18-1": 0.5,
+          "Syt-1": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Complexin",
+          "Synaptophysin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Syt-1": 1.0
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Syt-1",
+          "Synaptophysin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Munc18-1": 0.5,
+          "Complexin": 0.5
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Munc18-1",
+          "Syt-1",
+          "Synaptophysin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Complexin": 1.0
+        }
+      },
+      {
+        "state": [
+          "VAMP2",
+          "SNAP25",
+          "Syntaxin-1A",
+          "Complexin",
+          "Syt-1",
+          "Synaptophysin",
+          "SNCA"
+        ],
+        "next_event": {
+          "Munc18-1": 1.0
+        }
+      }
+    ]
+  },
+  "branches": [
+    {
+      "state": [
+        "VAMP2"
+      ],
+      "posterior_mean": {
+        "SNAP25": 0.5092233725690989,
+        "Synaptophysin": 0.29281910027449165,
+        "SNCA": 0.1979575271564094
+      },
+      "counts_by_source": {
+        "A": {
+          "SNAP25": 60,
+          "Synaptophysin": 20,
+          "SNCA": 20
+        },
+        "B": {
+          "SNAP25": 8,
+          "Synaptophysin": 24,
+          "SNCA": 8
+        }
+      },
+      "accuracy_by_source": {
+        "A": 1.0,
+        "B": 0.85
+      }
+    }
+  ],
+  "shapley": {
+    "A": {
+      "SNAP25 before Synaptophysin": 0.27086440560718755,
+      "Synaptophysin before SNAP25": -0.27086440560718766,
+      "Incomplete": 0.0
+    },
+    "B": {
+      "SNAP25 before Synaptophysin": -0.162662269459884,
+      "Synaptophysin before SNAP25": 0.162662269459884,
+      "Incomplete": 0.0
+    }
+  },
+  "nonoverlap_flags": [
+    {
+      "source_a": "A",
+      "source_b": "B",
+      "outcome": "SNAP25 before Synaptophysin"
+    },
+    {
+      "source_a": "A",
+      "source_b": "B",
+      "outcome": "Synaptophysin before SNAP25"
+    }
+  ],
+  "assumptions": [
+    "Condition-matched independent classified next events; known symmetric classification accuracy.",
+    "Independent Dirichlet priors across states; no transition from a static structural measurement without calibration.",
+    "Source conflicts are descriptive; pooling assumes a shared underlying mechanism.",
+    "95% credible intervals are Monte Carlo conditional on declared calibration and model; no between-study heterogeneity model.",
+    "Shapley enumerates all source subsets and explains posterior predictive means, not causal effects."
+  ],
+  "library_comparison": {
+    "baseline": {
+      "SNAP25 before Synaptophysin": 0.6082021361473036,
+      "Synaptophysin before SNAP25": 0.3917978638526963,
+      "Incomplete": 0.0
+    },
+    "query": {
+      "SNAP25 before Synaptophysin": 0.6082021361473036,
+      "Synaptophysin before SNAP25": 0.3917978638526963,
+      "Incomplete": 0.0
+    },
+    "reference_matches_exact": true
+  }
+}

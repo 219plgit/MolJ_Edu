@@ -4,9 +4,9 @@ title: "Molecular Jigsaw Education"
 version: "1.2.0"
 authors:
   - family-names: "Liò"
-    given-names: "Maria Teresa"
-  - family-names: "Liò"
     given-names: "Pietro"
     orcid: "https://orcid.org/0000-0002-0540-5053"
+  - family-names: "Liò"
+    given-names: "Maria Teresa"
 license: MIT
 repository-code: "https://github.com/219plgit/MolJ_Edu"

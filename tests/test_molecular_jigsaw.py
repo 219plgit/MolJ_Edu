@@ -190,8 +190,10 @@ def pdf_text(path):
     """The text of a PDF, where poppler is installed; otherwise the empty string, and the caller's checks
     on the words of a PDF do not run.  The checks on which files exist run everywhere."""
     import shutil, subprocess
-    if not shutil.which("pdftotext"): return ""
-    return subprocess.run(["pdftotext", "-layout", str(path), "-"], capture_output=True, text=True).stdout
+    if shutil.which("pdftotext"):
+        return subprocess.run(["pdftotext", "-layout", str(path), "-"], capture_output=True, text=True, check=True).stdout
+    from pypdf import PdfReader
+    return "\n".join(page.extract_text() or "" for page in PdfReader(path).pages)
 
 
 def test_nothing_in_the_student_half_of_a_pack_gives_an_answer_away(tmp_path):
@@ -520,3 +522,16 @@ def test_pdb_code_is_printed_on_the_piece(tmp_path):
     d = tmp_path / "bad"; d.mkdir()
     (d / "interfaces.csv").write_text("protein_a,protein_b\nA,B\n"); (d / "pieces.csv").write_text("name,kind,note,pdb\nA,protein,,haemoglobin\nB,protein,,\n")
     with pytest.raises(ValueError, match="PDB code"): EduModel.from_dir(str(d))
+
+
+def test_u1_structural_provenance_matches_subcomplexes():
+    pieces = {p.name:p.pdb for p in EduModel.builtin("u1_snrnp").pieces}
+    assert pieces["U1 snRNA"] == pieces["SmB"] == pieces["U1-C"] == "4PJO"
+    assert pieces["U1-A"] == pieces["U1-70K"] == pieces["stem-loop I"] == pieces["stem-loop II"] == "4PKD"
+    import csv
+    from pathlib import Path
+    model_dir = Path(__import__("molecular_jigsaw").__file__).parent / "models" / "u1_snrnp"
+    with (model_dir / "interfaces.csv").open() as fh:
+        for row in csv.DictReader(fh):
+            if row["protein_a"] == "stem-loop II" or row["protein_b"] in ("U1-A", "stem-loop II"):
+                assert "4PKD" in row["source"] and "4PJO" not in row["source"]

@@ -1,0 +1,6 @@
+Conservation extension (manuscript v51; 26 December 2026)
+- Conservation regressions passed within the complete 100-test suite.
+- 22 of 22 built-in models reproduce stored answers; all three hypothesis sets compared.
+- Wheel built and installed into a clean target directory. The installed package generated the haemoglobin card and answers using the bundled CSV/JSON inputs.
+- RCSB PDB FASTA records match the bundled six sequences. Structural contact counts are the documented original PCJ table, not a new coordinate extraction.
+- No validation with target learners or physical printing is claimed.

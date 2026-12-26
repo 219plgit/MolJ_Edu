@@ -1,0 +1,263 @@
+{
+  "next": {
+    "native": {
+      "model": "vamp2",
+      "nucleus": "VAMP2",
+      "pair": [
+        "SNAP25",
+        "Synaptophysin"
+      ],
+      "policy": "next",
+      "provenance": "Illustrative transition weights; not measured kinetics",
+      "complete_orders": 252,
+      "reachable_states": 40,
+      "first_event": {
+        "SNAP25": "1/3",
+        "Synaptophysin": "1/3",
+        "SNCA": "1/3"
+      },
+      "weights": {
+        "SNAP25": "1",
+        "Syntaxin-1A": "1",
+        "Munc18-1": "1",
+        "Complexin": "1",
+        "Syt-1": "1",
+        "Synaptophysin": "1",
+        "SNCA": "1"
+      },
+      "outcomes": {
+        "SNAP25 before Synaptophysin": "1/2",
+        "Synaptophysin before SNAP25": "1/2",
+        "Incomplete": "0"
+      }
+    },
+    "reference": {
+      "baseline": {
+        "SNAP25 before Synaptophysin": 0.5,
+        "Synaptophysin before SNAP25": 0.5,
+        "Incomplete": 0.0
+      },
+      "query": {
+        "SNAP25 before Synaptophysin": 0.5,
+        "Synaptophysin before SNAP25": 0.5,
+        "Incomplete": 0.0
+      },
+      "reference_matches_exact": true
+    },
+    "observed_SNCA_first": {
+      "baseline": {
+        "SNAP25 before Synaptophysin": 0.5,
+        "Synaptophysin before SNAP25": 0.5,
+        "Incomplete": 0.0
+      },
+      "query": {
+        "SNAP25 before Synaptophysin": 0.5,
+        "Synaptophysin before SNAP25": 0.5,
+        "Incomplete": 0.0
+      },
+      "reference_matches_exact": true
+    },
+    "forced_SNAP25_first": {
+      "baseline": {
+        "SNAP25 before Synaptophysin": 0.5,
+        "Synaptophysin before SNAP25": 0.5,
+        "Incomplete": 0.0
+      },
+      "query": {
+        "SNAP25 before Synaptophysin": 1.0,
+        "Synaptophysin before SNAP25": 0.0,
+        "Incomplete": 0.0
+      },
+      "reference_matches_exact": true
+    },
+    "counterfactual": {
+      "baseline": {
+        "SNAP25 before Synaptophysin": 0.5,
+        "Synaptophysin before SNAP25": 0.5,
+        "Incomplete": 0.0
+      },
+      "query": {
+        "SNAP25 before Synaptophysin": 1.0,
+        "Synaptophysin before SNAP25": 0.0,
+        "Incomplete": 0.0
+      },
+      "reference_matches_exact": true
+    }
+  },
+  "complete": {
+    "native": {
+      "model": "vamp2",
+      "nucleus": "VAMP2",
+      "pair": [
+        "SNAP25",
+        "Synaptophysin"
+      ],
+      "policy": "complete",
+      "provenance": "Illustrative transition weights; not measured kinetics",
+      "complete_orders": 252,
+      "reachable_states": 40,
+      "first_event": {
+        "SNAP25": "5/7",
+        "Synaptophysin": "1/7",
+        "SNCA": "1/7"
+      },
+      "weights": {
+        "SNAP25": "1",
+        "Syntaxin-1A": "1",
+        "Munc18-1": "1",
+        "Complexin": "1",
+        "Syt-1": "1",
+        "Synaptophysin": "1",
+        "SNCA": "1"
+      },
+      "outcomes": {
+        "SNAP25 before Synaptophysin": "5/6",
+        "Synaptophysin before SNAP25": "1/6",
+        "Incomplete": "0"
+      }
+    },
+    "reference": {
+      "baseline": {
+        "SNAP25 before Synaptophysin": 0.8333333333333334,
+        "Synaptophysin before SNAP25": 0.16666666666666666,
+        "Incomplete": 0.0
+      },
+      "query": {
+        "SNAP25 before Synaptophysin": 0.8333333333333334,
+        "Synaptophysin before SNAP25": 0.16666666666666666,
+        "Incomplete": 0.0
+      },
+      "reference_matches_exact": true
+    },
+    "observed_SNCA_first": {
+      "baseline": {
+        "SNAP25 before Synaptophysin": 0.8333333333333334,
+        "Synaptophysin before SNAP25": 0.16666666666666666,
+        "Incomplete": 0.0
+      },
+      "query": {
+        "SNAP25 before Synaptophysin": 0.8333333333333334,
+        "Synaptophysin before SNAP25": 0.16666666666666666,
+        "Incomplete": 0.0
+      },
+      "reference_matches_exact": true
+    },
+    "forced_SNAP25_first": {
+      "baseline": {
+        "SNAP25 before Synaptophysin": 0.8333333333333334,
+        "Synaptophysin before SNAP25": 0.16666666666666666,
+        "Incomplete": 0.0
+      },
+      "query": {
+        "SNAP25 before Synaptophysin": 1.0,
+        "Synaptophysin before SNAP25": 0.0,
+        "Incomplete": 0.0
+      },
+      "reference_matches_exact": true
+    },
+    "counterfactual": {
+      "baseline": {
+        "SNAP25 before Synaptophysin": 0.8333333333333334,
+        "Synaptophysin before SNAP25": 0.16666666666666666,
+        "Incomplete": 0.0
+      },
+      "query": {
+        "SNAP25 before Synaptophysin": 1.0,
+        "Synaptophysin before SNAP25": 0.0,
+        "Incomplete": 0.0
+      },
+      "reference_matches_exact": true
+    }
+  },
+  "weighted": {
+    "native": {
+      "model": "vamp2",
+      "nucleus": "VAMP2",
+      "pair": [
+        "SNAP25",
+        "Synaptophysin"
+      ],
+      "policy": "next",
+      "provenance": "Illustrative transition weights; not measured kinetics",
+      "complete_orders": 252,
+      "reachable_states": 40,
+      "first_event": {
+        "SNAP25": "4/7",
+        "Synaptophysin": "1/7",
+        "SNCA": "2/7"
+      },
+      "weights": {
+        "SNAP25": "2",
+        "Syntaxin-1A": "1",
+        "Munc18-1": "1",
+        "Complexin": "1",
+        "Syt-1": "1",
+        "Synaptophysin": "1/2",
+        "SNCA": "1"
+      },
+      "outcomes": {
+        "SNAP25 before Synaptophysin": "4/5",
+        "Synaptophysin before SNAP25": "1/5",
+        "Incomplete": "0"
+      }
+    },
+    "reference": {
+      "baseline": {
+        "SNAP25 before Synaptophysin": 0.7999999999999999,
+        "Synaptophysin before SNAP25": 0.19999999999999998,
+        "Incomplete": 0.0
+      },
+      "query": {
+        "SNAP25 before Synaptophysin": 0.7999999999999999,
+        "Synaptophysin before SNAP25": 0.19999999999999998,
+        "Incomplete": 0.0
+      },
+      "reference_matches_exact": true
+    }
+  },
+  "blocked": {
+    "native": {
+      "model": "vamp2",
+      "nucleus": "VAMP2",
+      "pair": [
+        "SNAP25",
+        "Synaptophysin"
+      ],
+      "policy": "next",
+      "provenance": "Illustrative transition weights; not measured kinetics",
+      "complete_orders": 252,
+      "reachable_states": 40,
+      "first_event": {
+        "Synaptophysin": "1/2",
+        "SNCA": "1/2"
+      },
+      "weights": {
+        "SNAP25": "0",
+        "Syntaxin-1A": "1",
+        "Munc18-1": "1",
+        "Complexin": "1",
+        "Syt-1": "1",
+        "Synaptophysin": "1",
+        "SNCA": "1"
+      },
+      "outcomes": {
+        "SNAP25 before Synaptophysin": "0",
+        "Synaptophysin before SNAP25": "0",
+        "Incomplete": "1"
+      }
+    },
+    "reference": {
+      "baseline": {
+        "SNAP25 before Synaptophysin": 0.0,
+        "Synaptophysin before SNAP25": 0.0,
+        "Incomplete": 1.0
+      },
+      "query": {
+        "SNAP25 before Synaptophysin": 0.0,
+        "Synaptophysin before SNAP25": 0.0,
+        "Incomplete": 1.0
+      },
+      "reference_matches_exact": true
+    }
+  }
+}

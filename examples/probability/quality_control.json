@@ -1,0 +1,54 @@
+{
+  "model": "quality_control",
+  "provenance": "Hypothetical teaching parameters",
+  "reference_parameters": {
+    "misfolding": 0.3,
+    "recognition": 0.8,
+    "refolding": 0.75,
+    "degradation": 0.8
+  },
+  "alternative_parameters": {
+    "misfolding": 0.6,
+    "recognition": 0.4,
+    "refolding": 0.75,
+    "degradation": 0.2
+  },
+  "reference": {
+    "Refolded": 0.18,
+    "Degraded": 0.096,
+    "Aggregated": 0.024,
+    "Native": 0.7
+  },
+  "alternative": {
+    "Refolded": 0.18,
+    "Degraded": 0.084,
+    "Aggregated": 0.336,
+    "Native": 0.4
+  },
+  "shapley": {
+    "misfolding": {
+      "Refolded": 0.135,
+      "Degraded": 0.078,
+      "Aggregated": 0.087,
+      "Native": -0.3
+    },
+    "recognition": {
+      "Refolded": -0.135,
+      "Degraded": 0.063,
+      "Aggregated": 0.072,
+      "Native": 0.0
+    },
+    "refolding": {
+      "Refolded": 0.0,
+      "Degraded": 0.0,
+      "Aggregated": 0.0,
+      "Native": 0.0
+    },
+    "degradation": {
+      "Refolded": 0.0,
+      "Degraded": -0.153,
+      "Aggregated": 0.153,
+      "Native": 0.0
+    }
+  }
+}
